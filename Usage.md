@@ -1,40 +1,9 @@
-This guide explains how to install and use Educator Tools, along with a feature-by-feature breakdown of all available options.
-
-## 1. Installation
-
-### 1.1 Downloading the Add-On
-
-To get started, download the latest version from the [official GitHub page](https://github.com/ShapescapeMC/Educator-Tools).
-
-* Visit the [Releases](https://github.com/ShapescapeMC/Educator-Tools/releases) section.
-* Download the latest .mcaddon file.
-
-### 1.2 Importing into Minecraft Education
-
-Once downloaded, follow these steps to install the add-on:
-
-1. Locate the .mcaddon file.
-1. If both Minecraft Education and Minecraft Bedrock are installed, right-click the file.
-1. Select "Open with Minecraft Education".
-1. The game will launch automatically.
-1. If prompted, sign in to complete the process.
-1. The Add-On is installed.
-
-### 1.3 Activating Educator Tools in a World
-
-1. Create a new world or edit an existing world.
-1. Navigate to:
-1. Resource Packs → Activate Educator Tools.
-1. Behavior Packs → Make sure Educator Tools is enabled.
-1. Start the world and access Educator Tools via the provided in-game toolbox item.
+This guide explains how to use Educator Tools, along with a feature-by-feature breakdown of all available options.
 
 
-***
+## 1. Features
 
-
-## 2. Features
-
-### 2.1 Accessing Educator Tools
+### 1.1 Accessing Educator Tools
 
 Educator Tools is accessed via a special in-game item.
 
@@ -42,14 +11,14 @@ Educator Tools is accessed via a special in-game item.
 
 The main menu contains the following tools:
 
-- [Teleport](https://github.com/ShapescapeMC/Educator-Tools/wiki/Usage#22-teleport)
-- [Gamemode](https://github.com/ShapescapeMC/Educator-Tools/wiki/Usage#23-gamemode)
-- [Timer](https://github.com/ShapescapeMC/Educator-Tools/wiki/Usage#24-timer)
-- [World Settings](https://github.com/ShapescapeMC/Educator-Tools/wiki/Usage#25-world-settings)
-- [Lock Players](https://github.com/ShapescapeMC/Educator-Tools/wiki/Usage#26-lock-players)
-- [Letter and Number Blocks](https://github.com/ShapescapeMC/Educator-Tools/wiki/Usage#27-letter-and-number-blocks)
+- [Teleport](https://github.com/ShapescapeMC/Educator-Tools/wiki/Usage#12-teleport)
+- [Gamemode](https://github.com/ShapescapeMC/Educator-Tools/wiki/Usage#13-gamemode)
+- [Timer](https://github.com/ShapescapeMC/Educator-Tools/wiki/Usage#14-timer)
+- [World Settings](https://github.com/ShapescapeMC/Educator-Tools/wiki/Usage#15-world-settings)
+- [Lock Players](https://github.com/ShapescapeMC/Educator-Tools/wiki/Usage#16-lock-players)
+- [Letter and Number Blocks](https://github.com/ShapescapeMC/Educator-Tools/wiki/Usage#17-letter-and-number-blocks)
 
-### 2.2 Teleport
+### 1.2 Teleport
 
 Teachers can instantly move students to maintain control during lessons.
 The tool will ask you to select a subject to teleport.
@@ -58,7 +27,7 @@ The tool will ask you to select a subject to teleport.
 * Teleport You → Select a player to teleport to.
 * Teleport All → Moves all players to a specific user.
 
-### 2.3 Gamemode
+### 1.3 Gamemode
 
 Quickly change game modes for all students or yourself.
 
@@ -67,7 +36,7 @@ Quickly change game modes for all students or yourself.
 * Creative → Players have unlimited resources and free building.
 * Adventure → Players explore but cannot modify blocks.
 
-### 2.4 Timer
+### 1.4 Timer
 
 The Timer Tool provides in-game countdown timers for structured activities.
 The timer is visible both in the world and in the Boss Bar at the top of the screen.
@@ -83,7 +52,7 @@ The timer is visible both in the world and in the Boss Bar at the top of the scr
    - **Delete** → Removes the timer.
    - **Hide Timer Entity** → Makes the in-world timer invisible while keeping it active.
 
-### 2.5 World Settings
+### 1.5 World Settings
 
 This tool allows you to update game rules without needing to leave the game typing any commands.
 The list of game rules that can be toggles through Educator Tools:
@@ -96,7 +65,7 @@ The list of game rules that can be toggles through Educator Tools:
 * Command Blocks
 * World Damage
 
-### 2.6 Lock Players
+### 1.6 Lock Players
 
 The Lock Players Tool allows teachers to control student movement within a specific area.
 
@@ -131,7 +100,7 @@ If you would like to teleport all players to the Center at the same time.
 1. Go to **Lock Players**
 1. Select **Teleport to Center**
 
-### 2.7 Letter and Number Blocks
+### 1.7 Letter and Number Blocks
 
 Educator Tools introduces letter, number, and symbol blocks, useful for visual learning.
 
