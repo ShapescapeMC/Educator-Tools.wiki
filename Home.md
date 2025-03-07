@@ -6,4 +6,5 @@ Educator Tools for Minecraft Education is an open-source add-on designed to enha
 
 * [Introduction](https://github.com/ShapescapeMC/Educator-Tools/wiki/Introduction)
 * [Installation](https://github.com/ShapescapeMC/Educator-Tools/wiki/Installation)
+* [Usage](https://github.com/ShapescapeMC/Educator-Tools/wiki/Usage)
 * [Contributing](https://github.com/ShapescapeMC/Educator-Tools/wiki/Contributing)
