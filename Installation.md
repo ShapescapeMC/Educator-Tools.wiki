@@ -1,16 +1,30 @@
-## Step 1: Download the .mcaddon File
 
-Educator Tools is packaged as an .mcaddon file, which contains both the behavior and resource packs required for the add-on to function. To get started, download the latest version of the Educator Tools .mcaddon file [here](https://github.com/ShapescapeMC/Educator-Tools/releases).
+### 1. Downloading the Add-On
 
-## Step 2: Import into Minecraft Education
+To get started, download the latest version from the [official GitHub page](https://github.com/ShapescapeMC/Educator-Tools).
 
-Once you have the .mcaddon file, locate it on your device, right-click on it and open with Minecraft Education.
-This will automatically launch Minecraft Education and begin importing the add-on. If Minecraft Education is already open, you may need to restart the application for the import to complete successfully.
+* Visit the [Releases](https://github.com/ShapescapeMC/Educator-Tools/releases) section.
+* Download the latest .mcaddon file.
 
-## Step 3: Enable the Add-On in a World
+***
 
-1. Open Minecraft Education and navigate to the Play menu.
-2. Select Create New or choose an existing world to edit.
-3. In the World Settings, scroll down to the Resource Packs and Behavior Packs sections.
-4. Click My Packs, locate Educator Tools, and activate both the Resource Pack and Behavior Pack.
-5. Click Create or Play to start using the tools in your world.
+### 2. Importing into Minecraft Education
+
+Once downloaded, follow these steps to install the add-on:
+
+1. Locate the .mcaddon file.
+1. If both Minecraft Education and Minecraft Bedrock are installed, right-click the file.
+1. Select "Open with Minecraft Education".
+1. The game will launch automatically.
+1. If prompted, sign in to complete the process.
+1. The Add-On is installed.
+
+***
+
+### 3. Activating Educator Tools in a World
+
+1. Create a new world or edit an existing world.
+1. Navigate to:
+     - Resource Packs → Activate Educator Tools.
+     - Behavior Packs → Make sure Educator Tools is enabled.
+1. Start the world and access Educator Tools via the provided in-game toolbox item.
