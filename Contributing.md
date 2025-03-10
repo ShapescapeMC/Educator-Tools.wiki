@@ -19,6 +19,9 @@ Before you begin, make sure you have installed the following:
 - **Regolith**  
   Our project uses Regolith (from Bedrock-Oss) as a compiler for our files. Follow the installation instructions available in [Regolith’s official documentation](https://regolith-docs.readthedocs.io/en/latest/introduction/installation/).
 
+- **Minecraft Education**
+  You need Minecraft Education installed [from the Windows Installer](https://aka.ms/downloadmee-desktopApp) in order for Regolith to compile correctly.
+
 ---
 
 ## 2. Cloning the Repository
