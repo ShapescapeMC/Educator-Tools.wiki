@@ -116,4 +116,4 @@ After making your changes:
 * Load it into Minecraft.
 * Check logs for potential issues.
 
-Feel free to experiment with various fonts, colors, and images to create engaging educational materials!## Creating Custom Letter Blocks
+Feel free to experiment with various fonts, colors, and images to create engaging educational materials!
