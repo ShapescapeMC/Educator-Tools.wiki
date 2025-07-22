@@ -3,6 +3,7 @@
 
 ***
 # How to
+- ## 🪛 [Installation](/ShapescapeMC/Educator-Tools/wiki/Installation)
 - ## 🕹️ [Usage](/ShapescapeMC/Educator-Tools/wiki/Usage)
 - ## 🧰 [Advanced Usage](/ShapescapeMC/Educator-Tools/wiki/Advaced-Usage)
 
