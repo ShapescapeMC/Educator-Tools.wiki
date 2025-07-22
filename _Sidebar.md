@@ -10,6 +10,7 @@
 # Help us
 - 💁 [Contributing](/ShapescapeMC/Educator-Tools/wiki/Contributing)
 
+<br/><br/><br/>
 <p align="center">
   <img src="/ShapescapeMC/Educator-Tools/raw/main/assets/educator_tools_logo.png" alt="Educator Tools Logo" width="150"/>
 </p>
