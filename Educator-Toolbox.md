@@ -27,6 +27,10 @@ The Educator Toolbox contains the following tools:
 
 Teachers can instantly move students to maintain control during lessons.
 
+### Prerequisites
+
+**Minimum Players Required**: This tool requires at least 2 players to be online in the world.
+
 ### How to Use
 
 1. Select **Teleport** from the main menu
@@ -129,21 +133,36 @@ Disable player screens with custom messages for classroom attention management.
 - **Screen Overlay** → Darkens player screens completely
 - **Custom Message** → Display instructional text
 - **Player Protection** → Focused players become invulnerable and immobilized
+- **State Restoration** → When Focus Mode is disabled, all player states (gamemode, position, etc.) are restored to their previous values
 - **Teacher Immunity** → Teachers are never affected by Focus Mode
 - **Chat Limitation** → Note that chat cannot be disabled due to Minecraft limitations
+- **Offline Player Support** → Focus Mode settings can be applied to and managed for offline players
+
+### Focus Mode Management
+
+- **Global Disable** → Instantly disable Focus Mode for all players, including offline players
+- **Individual Control** → Enable/disable Focus Mode for specific teams or players
+- **Persistent Settings** → Focus Mode settings persist for offline players and apply when they reconnect
 
 ### How to Use
 
 1. Select **Focus Mode** from the main menu
 2. Choose between:
-   - **Disable Globally** → Affect all players
+   - **Disable Globally** → Affect all players (including offline)
    - **Select Team** → Target specific teams or players
 3. Configure the focus message
 4. Toggle Focus Mode on/off as needed
 
+**Note**: When Focus Mode is disabled, all affected players automatically return to their previous state before Focus Mode was activated.
+
 ## Lock Players
 
 Control where players can move by setting movement boundaries.
+
+### Features
+
+- **Offline Player Support** → Lock settings can be applied to offline players and will take effect when they reconnect
+- **Persistent Boundaries** → Lock settings remain active for offline players
 
 ### Lock Modes
 
@@ -171,7 +190,7 @@ Control where players can move by setting movement boundaries.
 1. Select **Lock Players** from the main menu
 2. Choose **Add a New Lock** or **View Blocked Teams**
 3. Configure lock settings:
-   - Select the team or player to lock
+   - Select the team or player to lock (including offline players)
    - Set the radius
    - Choose lock mode (Center or Player)
    - Configure boundary and teleport options
@@ -233,6 +252,10 @@ Create new teams with:
 ## Inventory Management
 
 Control and manipulate player inventories across teams or individuals.
+
+### Prerequisites
+
+**Minimum Players Required**: This tool requires at least 2 players to be online in the world for copy operations.
 
 ### Available Operations
 
