@@ -1,5 +1,3 @@
-# Educator Toolbox
-
 The Educator Toolbox is the central hub for all classroom management tools in Educator Tools. This comprehensive guide covers all available features and their usage.
 
 ## Accessing the Educator Toolbox
