@@ -73,6 +73,8 @@ Educator Tools supports custom letter block sets with different fonts, colors, a
 
 For detailed instructions on creating your own letter block sets, see the [Advanced Usage Guide](/ShapescapeMC/Educator-Tools/wiki/Advaced-Usage).
 
+Looking for an even larger ready‑made collection? Check out the optional expansion: [More Letter Blocks](/ShapescapeMC/Educator-Tools/wiki/More-Letter-Blocks) which adds hundreds of additional characters across 9 themed backgrounds.
+
 Custom letter blocks support:
 
 - **Custom Fonts**: Use any TrueType font (.ttf files)
