@@ -4,7 +4,30 @@
 
 Educator Tools for Minecraft Education is an open-source add-on designed to enhance classroom management, lesson facilitation, and interactivity within Minecraft Education.
 
-* [Introduction](https://github.com/ShapescapeMC/Educator-Tools/wiki/Introduction)
-* [Installation](https://github.com/ShapescapeMC/Educator-Tools/wiki/Installation)
-* [Usage](https://github.com/ShapescapeMC/Educator-Tools/wiki/Usage)
-* [Contributing](https://github.com/ShapescapeMC/Educator-Tools/wiki/Contributing)
+---
+
+### 🏠 Getting Started
+
+- 📜 [Introduction](/ShapescapeMC/Educator-Tools/wiki/Introduction)
+- 🚀 [Installation](/ShapescapeMC/Educator-Tools/wiki/Installation)
+
+### 🎮 User Guide
+
+- 🧰 [Educator Toolbox](/ShapescapeMC/Educator-Tools/wiki/Educator-Toolbox)
+- 🔤 [Letter Blocks](/ShapescapeMC/Educator-Tools/wiki/Letter-Blocks)
+  - ✏️ [Custom Letter Blocks](/ShapescapeMC/Educator-Tools/wiki/Custom-Letter-Blocks)
+
+### 🛠️ For Developers
+
+- 💁 [Contributing](/ShapescapeMC/Educator-Tools/wiki/Contributing)
+- 🔧 [Development Setup](/ShapescapeMC/Educator-Tools/wiki/Development-Setup)
+- 🌐 [Translations](/ShapescapeMC/Educator-Tools/wiki/Translations)
+
+### 📚 Resources
+
+- 📥 [Downloads](https://github.com/ShapescapeMC/Educator-Tools/releases)
+- 🐛 [Issue Tracker](https://github.com/ShapescapeMC/Educator-Tools/issues)
+
+---
+
+<p align="center"><em>Made with ❤ by Shapescape – Enhancing Classroom Management</em></p>
