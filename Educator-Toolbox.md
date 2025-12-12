@@ -12,16 +12,16 @@ All teachers automatically receive the Educator Toolbox in their inventory. The 
 
 The Educator Toolbox contains the following tools:
 
-- [🚀 Teleport](#teleport)
-- [🎮 Gamemode](#gamemode)
-- [❤️ Manage Health](#manage-health)
-- [📋 Assignments](#assignments)
-- [👁️ Focus Mode](#focus-mode)
-- [🔒 Lock Players](#lock-players)
-- [⏰ Timer](#timer)
-- [👥 Teams Management](#teams-management)
-- [🎒 Inventory Management](#inventory-management)
-- [🌍 World Management](#world-management)
+- [🚀 Teleport](#-teleport)
+- [🎮 Gamemode](#-gamemode)
+- [❤️ Manage Health](#-manage-health)
+- [📋 Assignments](#-assignments)
+- [👁️ Focus Mode](#-focus-mode)
+- [🔒 Lock Players](#-lock-players)
+- [⏰ Timer](#-timer)
+- [👥 Teams Management](#-teams-management)
+- [🎒 Inventory Management](#-inventory-management)
+- [🌍 World Management](#-world-management)
 
 ## 🚀 Teleport
 
