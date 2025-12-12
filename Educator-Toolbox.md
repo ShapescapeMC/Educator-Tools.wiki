@@ -22,6 +22,7 @@ The Educator Toolbox contains the following tools:
 - [👥 Teams Management](#teams-management)
 - [🎒 Inventory Management](#inventory-management)
 - [🌍 World Management](#world-management)
+- [🚫 Classroom Limitations](#classroom-limitations)
 
 ## 🚀 Teleport
 
@@ -208,6 +209,51 @@ Control and manipulate player inventories across teams or individuals. This tool
 5. Confirm the action
 
 Copy operations require both source and target players to be online.
+
+## 🚫 Classroom Limitations
+
+Disable specific Minecraft mechanics and entities to create a controlled classroom environment.
+
+### Features
+
+Classroom Limitations provides granular control over items and entities that might disrupt learning activities. Teachers can selectively disable problematic game mechanics while maintaining the educational experience.
+
+### Item Restrictions
+
+Control which items students can use:
+
+- **Ender Pearls** → Prevent students from using or holding ender pearls
+- **Eggs** → Prevent students from throwing eggs
+- **Arrows** → Remove arrows from inventories and block their usage
+- **Elytra** → Prevent students from gliding using Elytra
+- **Fireworks** → Prevent students from using firework rockets
+- **TNT** → Remove TNT from inventories and prevent placement
+- **Dragon Egg** → Prevent students from obtaining or using the dragon egg
+- **Potions** → Prevent students from using potions, splash potions, lingering potions, and ominous bottles
+
+### Entity Restrictions
+
+Prevent specific entities from spawning:
+
+- **Wither** → Prevent the Wither boss from spawning
+- **Snow Golem** → Prevent snow golems from spawning
+- **Iron Golem** → Prevent iron golems from spawning
+- **Ender Dragon** → Prevent the Ender Dragon from spawning
+- **Elder Guardian** → Prevent elder guardians from spawning
+- **Warden** → Prevent the Warden from spawning
+
+### How It Works
+
+When an item restriction is enabled, the system automatically removes restricted items from student inventories and prevents their use. When entity restrictions are enabled, the system blocks the spawning of restricted entities. Students receive chat notifications when they attempt to use restricted items or spawn blocked entities. Teachers are never affected by item restrictions and can use all items freely.
+
+### How to Use
+
+1. Select **Classroom Limitations** from the main menu
+2. Navigate between **Disable Item usage** and **Disable Entities** sections
+3. Toggle individual restrictions on or off
+4. Changes apply immediately to all students
+5. Restricted items are automatically removed from inventories
+6. Blocked entities cannot spawn in the world
 
 ## 🌍 World Management
 
