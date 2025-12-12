@@ -16,6 +16,8 @@ Educator Tools for Minecraft Education is an open-source add-on designed to enha
 - 🧰 [Educator Toolbox](/ShapescapeMC/Educator-Tools/wiki/Educator-Toolbox)
 - 🔤 [Letter Blocks](/ShapescapeMC/Educator-Tools/wiki/Letter-Blocks)
   - ✏️ [Custom Letter Blocks](/ShapescapeMC/Educator-Tools/wiki/Custom-Letter-Blocks)
+  - ➕ [More Letter Blocks](/ShapescapeMC/Educator-Tools/wiki/More-Letter-Blocks)
+
 
 ### 🛠️ For Developers
 
