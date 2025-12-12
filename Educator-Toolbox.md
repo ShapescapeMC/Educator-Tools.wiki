@@ -14,7 +14,7 @@ The Educator Toolbox contains the following tools:
 
 - [🚀 Teleport](#-teleport)
 - [🎮 Gamemode](#-gamemode)
-- [❤️ Manage Health](#-manage-health)
+- [❤️ Manage Health](#%EF%B8%8F-manage-health)
 - [📋 Assignments](#-assignments)
 - [👁️ Focus Mode](#%EF%B8%8F-focus-mode)
 - [🔒 Lock Players](#-lock-players)
