@@ -230,8 +230,10 @@ Toggle game rules without commands:
 
 #### Daytime Settings
 
-- **Select Daytime** → Choose specific times (Day, Night, Noon, Midnight, Sunrise, Sunset)
+- **Select Daytime** → Choose specific times (Day, Night, Noon, Midnight, Sunrise, Sunset, Real Time)
 - **Daytime Cycle** → Toggle day/night progression
+
+The **Real Time** option synchronizes the in-game time with your local real-world time, making the Minecraft day/night cycle match the actual time of day.
 
 #### Weather Settings
 
