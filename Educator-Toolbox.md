@@ -16,7 +16,7 @@ The Educator Toolbox contains the following tools:
 - [🎮 Gamemode](#-gamemode)
 - [❤️ Manage Health](#-manage-health)
 - [📋 Assignments](#-assignments)
-- [👁️ Focus Mode](#-focus-mode)
+- [👁️ Focus Mode](#%EF%B8%8F-focus-mode)
 - [🔒 Lock Players](#-lock-players)
 - [⏰ Timer](#-timer)
 - [👥 Teams Management](#-teams-management)
