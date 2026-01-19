@@ -19,6 +19,7 @@ The Educator Toolbox contains the following tools:
 - [👁️ Focus Mode](#%EF%B8%8F-focus-mode)
 - [🔒 Lock Players](#-lock-players)
 - [⏰ Timer](#-timer)
+- [🏷️ Custom Nicknames](#%EF%B8%8F-custom-nicknames)
 - [👥 Teams Management](#-teams-management)
 - [🎒 Inventory Management](#-inventory-management)
 - [🌍 World Management](#-world-management)
@@ -191,7 +192,96 @@ Create new custom teams, delete existing teams, edit team properties, and manage
 2. Choose the desired operation
 3. Follow prompts to create, edit, or manage teams
 
-## 🎒 Inventory Management
+## �️ Custom Nicknames
+
+Allow students to customize their player names with teacher oversight and approval. This feature enables personalized classroom experiences while maintaining teacher control over appropriate naming.
+
+### Features Overview
+
+**Teacher Management** provides full control over all student nicknames, nickname approval system, and customization settings. **Student Interface** allows students to set their own nickname with optional color customization. **Approval System** lets teachers review and approve or deny nickname requests before they take effect. **Custom Join/Leave Messages** display personalized notifications that include student nicknames. **Settings Control** gives teachers the ability to customize the entire nickname system behavior.
+
+### Nickname Settings
+
+Teachers can configure the nickname system with the following options:
+
+#### System Control
+
+- **Nicknames Enabled** → Toggle the entire nickname system on or off
+- **Prompt on Join** → When **OFF**, only teachers can modify nicknames. When **ON**, students are prompted to set a nickname upon joining the world. If a student cancels without setting a nickname, they must rejoin to try again or wait for the teacher to assign them one.
+- **Require Approval** → Enable teacher approval for all student nickname changes
+- **Allow Custom Colors** → Permit students to choose custom colors for their nicknames
+- **Custom Leave/Join Messages** → Enable personalized join and leave messages that include nicknames
+
+### Teacher Interface
+
+Teachers can manage nicknames through the **Player Nicknames** menu option.
+
+#### Managing Nicknames
+
+1. Select **Player Nicknames** from the main menu
+2. Choose between:
+   - **Edit Player Nicknames** → Directly set or modify nicknames for specific students
+   - **Nickname Settings** → Configure system behavior
+   - **Approval Queue** → Review and approve/deny pending nickname requests
+
+#### Editing Player Nicknames
+
+1. Select a student to edit
+2. Enter the desired nickname (leave empty to remove the nickname)
+3. Choose a color for the nickname
+4. Confirm the change
+
+Teachers can set nicknames directly without requiring student approval, and their changes apply immediately.
+
+#### Approving Nickname Requests
+
+When **Require Approval** is enabled:
+
+1. Select **Approval Queue** from the Player Nicknames menu
+2. View all pending nickname change requests
+3. Review each student's requested nickname
+4. Toggle the checkbox next to each request to approve or deny
+5. Submit your decisions
+
+Students receive notifications when their requests are approved or denied.
+
+#### Setting Your Nickname
+
+1. Select **Custom Nicknames** from the main menu (if available to students)
+2. Enter your desired nickname in the text field
+3. Select a color for your nickname (if **Allow Custom Colors** is enabled)
+4. Submit your nickname
+
+**Nickname Access:**
+
+- **If Prompt on Join is OFF** → The Custom Nicknames option will not appear to the student. Only teachers can assign nicknames to students.
+- **If Prompt on Join is ON** → You will be prompted to set a nickname when you join the world. If you cancel this prompt without setting a nickname, you will need to rejoin the world to be prompted again, or ask your teacher to set one for you.
+
+#### Nickname Submission
+
+- **Without Approval Required** → Nicknames take effect immediately
+- **With Approval Required** → Your nickname change is submitted for teacher review, and you receive confirmation once approved or denied
+- **Disabled Nicknames** → If nicknames are disabled, you cannot set or change your nickname
+
+### Nickname Features
+
+#### Display and Messages
+
+Nicknames are displayed in the game for all players to see, replacing the default Minecraft username in most contexts. **Join/Leave Messages** show personalized messages when students enter or leave:
+
+- Join: `[Nickname] joined the game (was [Original Name])`
+- Leave: `[Nickname] left the game (was [Original Name])`
+
+#### Color Support
+
+Nicknames support Minecraft color codes, allowing for colorful personalization. Students can choose from preset colors, or if allowed, select custom colors for their nicknames.
+
+#### Nickname Reset
+
+Teachers can clear a student's nickname by leaving the nickname field empty when editing. Students can also remove their nickname through the student interface.
+
+
+## �🎒 Inventory Management
 
 Control and manipulate player inventories across teams or individuals. This tool requires at least 2 players to be online in the world for copy operations.
 
