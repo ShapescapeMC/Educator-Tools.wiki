@@ -2,6 +2,19 @@
 
 The Educator Toolbox is your command center for classroom management in Minecraft Education. This guide provides an overview of all available tools.
 
+## Table of Contents
+
+- [Accessing the Educator Toolbox](#accessing-the-educator-toolbox)
+- [Tools by Category](#tools-by-category)
+  - [👥 Student Management Tools](#-student-management-tools)
+  - [🎓 Classroom Control Tools](#-classroom-control-tools)
+  - [🌍 World Management Tools](#-world-management-tools)
+- [Quick Access Guides](#quick-access-guides)
+- [Common Tasks](#common-tasks)
+- [All Tools Alphabetically](#all-tools-alphabetically)
+- [Tips for Using the Educator Toolbox](#tips-for-using-the-educator-toolbox)
+- [Beyond the Toolbox](#beyond-the-toolbox)
+
 ---
 
 ## Accessing the Educator Toolbox
@@ -15,17 +28,24 @@ The Educator Toolbox is accessed via a special in-game item that appears automat
 
 ![Educator Toolbox item](images/toolbox-item.png)
 
+> [!TIP]
+> **Quick Access:** Keep the Educator Toolbox in slot 1 of your hotbar. Press the `1` key anytime to quickly select it, then right-click to open the menu.
+
 ### Teacher Access
 
-✅ **All teachers automatically receive the Educator Toolbox** when they join the world
-✅ The toolbox cannot be removed from teacher inventories
-✅ If somehow lost, it can be recovered from the Creative Mode inventory (search for "Educator Toolbox")
-
-**Note:** Only teachers have access to the Educator Toolbox. Students can't use this item.
+> [!NOTE]
+> **Automatic Setup:**
+> - ✅ All teachers automatically receive the Educator Toolbox when they join the world
+> - ✅ The toolbox cannot be removed from teacher inventories
+> - ✅ If somehow lost, it can be recovered from the Creative Mode inventory (search for "Educator Toolbox")
+> - ✅ Only teachers have access to the Educator Toolbox - students cannot see or use this item
 
 ---
 
 ## Tools by Category
+
+> [!IMPORTANT]
+> **Start with [Essential Tools](Essential-Tools) first!** These 5 features (Custom Nicknames, Assignments, Focus Mode, Lock Players, Letter Blocks) are the most important and offer unique educational capabilities.
 
 All tools are organized into three main categories based on what they help you do:
 

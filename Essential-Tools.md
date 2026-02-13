@@ -2,6 +2,16 @@
 
 These are the 5 most important features of Educator Tools. These tools offer unique educational capabilities that don't exist in vanilla Minecraft. Master these first, then explore other features when you're ready.
 
+## Table of Contents
+
+- [Quick Reference](#quick-reference)
+- [🏷️ Custom Nicknames](#️-custom-nicknames)
+- [📋 Assignments](#-assignments)
+- [👁️ Focus Mode](#️-focus-mode)
+- [🔒 Lock Players](#-lock-players)
+- [🔤 Letter Blocks](#-letter-blocks)
+- [Next Steps](#next-steps)
+
 ---
 
 ## Quick Reference
@@ -22,10 +32,14 @@ These are the 5 most important features of Educator Tools. These tools offer uni
 Allows students to choose personalized display names that appear instead of their Minecraft usernames. You can configure whether students set their own names or if you assign them, and whether approval is required.
 
 ### Why it's essential
-- **Builds classroom community** - Students feel more connected with personalized names
-- **Respects identity** - Honor preferred names and pronouns
-- **Professionalism** - Use real names instead of gaming handles like "xXDragonSlayer99Xx"
-- **Engagement** - Students are more invested when they can personalize their experience
+
+> [!NOTE]
+> Custom Nicknames helps you build a professional, inclusive classroom environment where every student feels seen and respected.
+
+- ✅ **Builds classroom community** - Students feel more connected with personalized names
+- ✅ **Respects identity** - Honor preferred names and pronouns
+- ✅ **Professionalism** - Use real names instead of gaming handles like "xXDragonSlayer99Xx"
+- ✅ **Engagement** - Students are more invested when they can personalize their experience
 
 ### How to use it
 
@@ -58,6 +72,9 @@ Students receive notifications when approved or denied.
 
 ![Approval queue](images/nickname-approval-queue.png)
 
+> [!TIP]
+> **Batch approval:** You can approve or deny multiple nickname requests at once by checking/unchecking multiple boxes before clicking Submit.
+
 #### Manually Set Nicknames (Teacher Control)
 
 1. Right-click the **Educator Toolbox** in your hotbar
@@ -73,7 +90,8 @@ Students receive notifications when approved or denied.
 - **Require Approval: ON** - Maintain control over appropriate names
 - **Allow Custom Colors: Your choice** - Adds fun but can be distracting
 
-**⚠️ Note:** Nicknames persist across sessions. Students don't need to re-enter them every time they join.
+> [!IMPORTANT]
+> Nicknames persist across sessions. Once approved, students don't need to re-enter them every time they join the world.
 
 ---
 
@@ -83,11 +101,15 @@ Students receive notifications when approved or denied.
 Creates structured assignments where students can submit text responses and location markers. You can review submissions, track completion, and collect student work directly in Minecraft.
 
 ### Why it's essential
-- **Track student progress** - See who completed work and who needs support
-- **Collect reflections** - Gather written responses to prompts and questions
-- **Manage projects** - Students submit builds with descriptions and coordinates
-- **Formative assessment** - Quick check-ins and exit tickets
-- **Documentation** - Keep records of student learning
+
+> [!NOTE]
+> Assignments transforms Minecraft from a building game into a complete learning management system where you can track, assess, and document student work.
+
+- ✅ **Track student progress** - See who completed work and who needs support
+- ✅ **Collect reflections** - Gather written responses to prompts and questions
+- ✅ **Manage projects** - Students submit builds with descriptions and coordinates
+- ✅ **Formative assessment** - Quick check-ins and exit tickets
+- ✅ **Documentation** - Keep records of student learning
 
 ### How to use it
 
@@ -115,12 +137,15 @@ Creates structured assignments where students can submit text responses and loca
 4. Select an assignment to view submissions
 
 **What you see:**
-- List of all students who submitted
-- Each student's text response
-- Location coordinates where they submitted
-- Timestamp of submission
+- ✅ List of all students who submitted
+- ✅ Each student's text response
+- ✅ Location coordinates where they submitted
+- ✅ Timestamp of submission
 
 ![Assignment submissions](images/view-submissions.png)
+
+> [!TIP]
+> **Quick Review:** Use the teleport feature to visit each student's build location. This is much faster than walking around the world looking for projects!
 
 #### Review a Submission
 
@@ -140,15 +165,18 @@ When the deadline has passed or everyone has submitted:
 3. Confirm
 
 **What happens:**
-- Assignment moves to **Completed Assignments**
-- Students can no longer submit or edit
-- You can still view all submissions
+- ✅ Assignment moves to **Completed Assignments**
+- ✅ Students can no longer submit or edit
+- ✅ You can still view all submissions
+
+> [!NOTE]
+> **Completed assignments are archived, not deleted.** You can always go back and review previous submissions for grading or documentation purposes.
 
 **Example uses:**
-- "Describe your building process in 2-3 sentences"
-- "What did you learn about ecosystems today?"
-- "Submit your pyramid build with coordinates"
-- "Rate the activity 1-5 and explain why"
+- 📝 "Describe your building process in 2-3 sentences"
+- 🌱 "What did you learn about ecosystems today?"
+- 🏛️ "Submit your pyramid build with coordinates"
+- ⭐ "Rate the activity 1-5 and explain why"
 
 ![Assignment workflow demonstration](gifs/assignment-demo.gif)
 
@@ -160,11 +188,15 @@ When the deadline has passed or everyone has submitted:
 Dims students' screens, shows them a message, and prevents them from moving or interacting. Think of it as the "eyes on me" button for your digital classroom.
 
 ### Why it's essential
-- **Instant attention** - Stop everyone immediately when you need to speak
-- **Clear communication** - Display important messages on every screen
-- **Classroom management** - Digital equivalent of "hands up, eyes forward"
-- **Transitions** - Pause between activities to give new instructions
-- **Emergency tool** - Quickly stop all activity if needed
+
+> [!NOTE]
+> Focus Mode is the digital equivalent of saying "Hands up, eyes on me!" - it instantly gets every student's attention without raising your voice.
+
+- ✅ **Instant attention** - Stop everyone immediately when you need to speak
+- ✅ **Clear communication** - Display important messages on every screen
+- ✅ **Classroom management** - Digital equivalent of "hands up, eyes forward"
+- ✅ **Transitions** - Pause between activities to give new instructions
+- ✅ **Emergency tool** - Quickly stop all activity if needed
 
 ### How to use it
 
@@ -176,12 +208,15 @@ Dims students' screens, shows them a message, and prevents them from moving or i
 4. Click **Disable Globally** to toggle it to **Enable**
 
 **What students see:**
-- Screen dims/darkens completely
-- Your message appears in the center
-- They can't move, build, or interact
-- They become invulnerable (can't take damage)
+- 🌑 Screen dims/darkens completely
+- 💬 Your message appears in the center
+- 🚫 They can't move, build, or interact
+- 🛡️ They become invulnerable (can't take damage)
 
 ![Focus Mode active on student screen](images/focus-mode-student-view.png)
+
+> [!WARNING]
+> **Don't forget to disable it!** Students remain frozen until you manually turn Focus Mode off. Always check that you've disabled it before moving on.
 
 #### Turn Off Focus Mode
 
@@ -200,14 +235,17 @@ Dims students' screens, shows them a message, and prevents them from moving or i
 5. Configure the message
 6. Toggle Focus Mode ON/OFF for just that group
 
-**💡 Tips:**
-- Keep messages short and clear - students can't take notes while frozen
-- Use before explaining complex instructions
-- Great as a "pause button" for the whole class
-- Works on offline players - they'll see it when they rejoin
-- Teachers are never affected by Focus Mode
+> [!TIP]
+> **Keep messages short and clear** - Students can't take notes while frozen. Use Focus Mode to get attention, then disable it so they can write down instructions.
 
-**⚠️ Limitation:** Chat cannot be disabled during Focus Mode (Minecraft limitation).
+> [!TIP]
+> **Works on offline players** - If you enable Focus Mode while a student is offline, they'll see it immediately when they rejoin the world.
+
+> [!IMPORTANT]
+> **Teachers are never affected** - Focus Mode will never freeze you, even if you enable it globally. You can always move and work while students are paused.
+
+> [!CAUTION]
+> **Chat limitation:** Chat cannot be disabled during Focus Mode (Minecraft limitation). Students can still send messages while frozen.
 
 ![Focus Mode demonstration](gifs/focus-mode-toggle-demo.gif)
 
@@ -219,11 +257,15 @@ Dims students' screens, shows them a message, and prevents them from moving or i
 Creates invisible boundaries that prevent students from moving beyond a defined area. Students stay within the zone you set, either at a fixed location or following a player.
 
 ### Why it's essential
-- **Maintain focus** - Keep students in activity areas without constant reminders
-- **Guided learning** - Lead the class on tours while keeping everyone together
-- **Safety boundaries** - Prevent access to dangerous or unfinished areas
-- **Structured activities** - Confine students to specific build sites
-- **Classroom control** - Students can't wander off during lessons
+
+> [!NOTE]
+> Lock Players creates invisible boundaries that keep students focused on the learning area without constant verbal reminders or supervision.
+
+- ✅ **Maintain focus** - Keep students in activity areas without constant reminders
+- ✅ **Guided learning** - Lead the class on tours while keeping everyone together
+- ✅ **Safety boundaries** - Prevent access to dangerous or unfinished areas
+- ✅ **Structured activities** - Confine students to specific build sites
+- ✅ **Classroom control** - Students can't wander off during lessons
 
 ### How to use it
 
@@ -251,16 +293,18 @@ Creates invisible boundaries that prevent students from moving beyond a defined 
 
 #### Lock Modes Explained
 
-**Center Mode (Fixed Location):**
-- Sets a specific spot as the center of a boundary circle
-- Students can move freely within the radius
-- They can't leave the area
-- **When to use:** Building projects, confined activities, keeping students in one spot
+> [!NOTE]
+> **Center Mode (Fixed Location):**
+> - 📍 Sets a specific spot as the center of a boundary circle
+> - ✅ Students can move freely within the radius
+> - 🚫 They can't leave the area
+> - **When to use:** Building projects, confined activities, keeping students in one spot
 
-**Player Mode (Follow Mode):**
-- The boundary follows a specific player (usually you, the teacher)
-- Students must stay within radius as that player moves
-- **When to use:** Guided tours, walking lessons, keeping the class together
+> [!NOTE]
+> **Player Mode (Follow Mode):**
+> - 👥 The boundary follows a specific player (usually you, the teacher)
+> - 🚶 Students must stay within radius as that player moves
+> - **When to use:** Guided tours, walking lessons, keeping the class together while moving
 
 #### Remove a Lock
 
@@ -270,14 +314,17 @@ Creates invisible boundaries that prevent students from moving beyond a defined 
 4. Select the lock to remove
 5. Confirm removal
 
-**💡 Tips:**
-- Use **Player Mode** to lead guided tours while keeping the class together
-- Use **Center Mode** for independent work in specific areas
-- Set **Teleport to Center: ON** so students automatically return if they reach the edge
-- Remember to remove locks when activities are finished!
-- You can have multiple locks active for different teams
+> [!TIP]
+> **Player Mode for tours:** Use Player Mode to lead guided tours. Students will automatically follow you as you move, staying within the radius you set.
 
-**⚠️ Important:** Don't forget to unlock students when the activity is over!
+> [!TIP]
+> **Center Mode for building:** Use Center Mode for independent work. Students can work freely within their zone without wandering off.
+
+> [!TIP]
+> **Enable auto-return:** Set **Teleport to Center: ON** so students automatically teleport back if they reach the boundary edge.
+
+> [!WARNING]
+> **Don't forget to unlock!** Always remove locks when activities are finished. Students won't be able to explore or move to new areas until you remove the lock.
 
 ![Lock Players demonstration](gifs/lock-players-demo.gif)
 
@@ -289,20 +336,30 @@ Creates invisible boundaries that prevent students from moving beyond a defined 
 Provides special building blocks that display letters, numbers, and symbols. Students can place them like regular blocks to spell words, create math problems, or make educational displays in 3D space.
 
 ### Why it's essential
-- **Unique to Educator Tools** - This feature doesn't exist in vanilla Minecraft
-- **Visual literacy** - Students build words and see them in 3D
-- **Hands-on math** - Create equations and number lines students can walk through
-- **Engagement** - Kinesthetic learning through building
-- **Cross-curricular** - Works for language arts, math, signs, labels, and more
+
+> [!NOTE]
+> Letter Blocks is a **unique feature** that doesn't exist in vanilla Minecraft. It transforms Minecraft into a 3D literacy and numeracy learning environment.
+
+- ✅ **Unique to Educator Tools** - This feature doesn't exist in vanilla Minecraft
+- ✅ **Visual literacy** - Students build words and see them in 3D
+- ✅ **Hands-on math** - Create equations and number lines students can walk through
+- ✅ **Engagement** - Kinesthetic learning through building
+- ✅ **Cross-curricular** - Works for language arts, math, signs, labels, and more
 
 ### What's included
-- **Letters:** Uppercase and lowercase A-Z
-- **Numbers:** 0-9
-- **Math symbols:** +, -, ×, ÷, =
-- **Punctuation:** . , ? !
-- **Special characters:** ✓, ✗, arrows, currency symbols
+
+<details>
+<summary><strong>📦 Click to see all available characters</strong></summary>
+
+- **Letters:** Uppercase (A-Z) and lowercase (a-z)
+- **Numbers:** 0, 1, 2, 3, 4, 5, 6, 7, 8, 9
+- **Math symbols:** + (plus), - (minus), × (multiply), ÷ (divide), = (equals)
+- **Punctuation:** . (period), , (comma), ? (question mark), ! (exclamation point)
+- **Special characters:** ✓ (checkmark), ✗ (cross), → ↑ ↓ ← (arrows), $ € (currency)
 
 **Total:** Hundreds of blocks covering almost any character you might need!
+
+</details>
 
 ![Collection of available letter blocks](images/letter-blocks-collection.png)
 
@@ -340,39 +397,55 @@ To spell a word like "HELLO":
 4. Continue placing L, L, O in a row
 5. You now have "HELLO" spelled out in 3D!
 
-**💡 Tips:**
-- Place blocks at eye level or higher so they're easy to read
-- Leave empty spaces between words for readability
-- Stack blocks vertically for vertical text
-- Combine with regular blocks to create frames or backgrounds
-- Use different arrangements: horizontal lines, vertical columns, grids, shapes
+> [!TIP]
+> **Readability tips:**
+> - Place blocks at eye level or higher so they're easy to read
+> - Leave empty spaces between words for readability
+> - Stack blocks vertically for vertical text
+> - Combine with regular blocks to create frames or backgrounds
 
 ![Building the word HELLO with letter blocks](gifs/build-word-demo.gif)
 
 ### Classroom Activity Ideas
 
-**Language Arts:**
+<details>
+<summary><strong>📚 Language Arts Activities</strong></summary>
+
 - Spell vocabulary words
 - Build sentences
 - Create story titles
 - Label parts of speech
 - Build word walls
+- Practice spelling with peer review
 
-**Math:**
+</details>
+
+<details>
+<summary><strong>🔢 Math Activities</strong></summary>
+
 - Create number lines
 - Build equations (2 + 3 = 5)
 - Display multiplication tables
 - Show fractions and decimals
 - Label geometric shapes
+- Build giant calculators
 
-**General Education:**
+</details>
+
+<details>
+<summary><strong>🎓 General Education</strong></summary>
+
 - Create signs and labels
 - Build alphabets
 - Make classroom rules
 - Display learning objectives
 - Create collaborative word art
+- Design welcome messages
 
-**💡 Want more characters?** Check out [More Letter Blocks Extension](Extensions-More-Letter-Blocks) for hundreds of additional characters and 9 themed backgrounds!
+</details>
+
+> [!TIP]
+> **Want more characters?** Check out **[More Letter Blocks Extension](Extensions-More-Letter-Blocks)** for hundreds of additional characters and 9 themed backgrounds!
 
 ---
 

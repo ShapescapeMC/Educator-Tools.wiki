@@ -4,94 +4,147 @@
 
 ---
 
+## Table of Contents
+
+- [Overview](#overview)
+- [✨ What's Included](#-whats-included)
+  - [Character Sets](#character-sets)
+  - [Background Themes](#background-themes)
+- [📦 Installation](#-installation)
+- [🕹️ Using in the Classroom](#️-using-in-the-classroom)
+- [🧪 Classroom Activity Ideas](#-classroom-activity-ideas)
+- [⚙️ Best Practices & Tips](#️-best-practices--tips)
+- [🔁 Combining with Other Content](#-combining-with-other-content)
+- [📊 Content Comparison](#-content-comparison)
+- [🎓 Teaching Scenarios](#-teaching-scenarios)
+- [Troubleshooting](#troubleshooting)
+- [Uninstalling the Extension](#uninstalling-the-extension)
+- [Future Updates](#future-updates)
+- [Related Documentation](#related-documentation)
+- [Feedback & Support](#feedback--support)
+
+---
+
 ## Overview
 
-The More Letter Blocks extension adds a comprehensive collection of additional letter blocks to Educator Tools, perfect for:
-- Multilingual classrooms
-- Advanced math and science activities
-- Color-coded learning activities
-- Rich vocabulary displays
-- Specialized symbols and characters
+> [!NOTE]
+> This is an optional extension. The core Letter Blocks feature works perfectly without it. Install this extension only if you need the additional content.
 
-**This is an optional extension.** The core Letter Blocks feature works perfectly without it. Install this extension only if you need the additional content.
+The More Letter Blocks extension adds a comprehensive collection of additional letter blocks to Educator Tools, perfect for:
+- 🌍 Multilingual classrooms
+- 🧮 Advanced math and science activities
+- 🎨 Color-coded learning activities
+- 📚 Rich vocabulary displays
+- ✏️ Specialized symbols and characters
 
 ---
 
 ## ✨ What's Included
 
-### Hundreds of New Blocks
+> [!IMPORTANT]
+> This extension adds to the core Letter Blocks feature - it doesn't replace anything. You'll have all original blocks plus hundreds of new ones!
 
-The extension adds extensive character coverage beyond the default set:
+### Character Sets
 
-**Letters & Diacritics:**
+<details>
+<summary><strong>🔤 Letters & Diacritics</strong></summary>
+
 - Extended Latin alphabet with accents (á, é, í, ñ, ü, etc.)
 - Support for multiple European languages
 - Uppercase and lowercase variants
+- Perfect for authentic spelling in Spanish, French, German, Portuguese, and more
 
-**Math Symbols:**
+</details>
+
+<details>
+<summary><strong>🧮 Math Symbols</strong></summary>
+
 - Advanced operators (√, ∑, ∫, ∞, ≈, ≠, ≤, ≥)
 - Greek letters (π, Σ, Δ, Ω, α, β, etc.)
 - Fractions and exponents support
+- Essential for algebra, geometry, calculus, and advanced math lessons
 
-**Special Characters:**
+</details>
+
+<details>
+<summary><strong>✨ Special Characters</strong></summary>
+
 - Additional arrows (⇒, ⇐, ⇑, ⇓, ↔)
 - Checkmarks and crosses (✓, ✗, ✔, ✘)
 - Stars, hearts, and decorative symbols
 - Currency symbols (€, £, ¥, ₹, ₽)
 - Punctuation and typography marks
 
-**Teaching Icons:**
-- Visual indicators for correct/incorrect
+</details>
+
+<details>
+<summary><strong>📍 Teaching Icons</strong></summary>
+
+- Visual indicators for correct/incorrect answers
 - Emphasis and attention symbols
-- Organizational markers
+- Organizational markers for activities
+- Great for self-checking stations and assessments
+
+</details>
+
+### Background Themes
 
 ---
 
 ## 🎨 Background Themes
 
-Every character is available across **9 distinct themed backgrounds**, allowing you to color-code activities and organize learning visually:
+Every character is available across **9 distinct themed backgrounds**, allowing you to color-code activities and organize learning visually.
 
-### 1. **Blank (Base)**
+> [!TIP]
+> Use different background themes to color-code parts of speech, team assignments, or activity stations. For example: blue blocks for nouns, red for verbs, green for adjectives, and yellow for adverbs.
+
+<details>
+<summary><strong>View All 9 Background Themes</strong></summary>
+
+### 1. 🤍 Blank (Base)
 - Clean neutral background
-- Best for: General use, flexible displays
+- **Best for:** General use, flexible displays
 
-### 2. **Red Outline**
+### 2. 🔴 Red Outline
 - High-attention visual style
-- Best for: Warnings, important instructions, errors, "stop" indicators
+- **Best for:** Warnings, important instructions, errors, "stop" indicators
 
-### 3. **Blue Outline**
+### 3. 🔵 Blue Outline
 - Cool, calm information aesthetic
-- Best for: Information displays, labels, directions, "think" prompts
+- **Best for:** Information displays, labels, directions, "think" prompts
 
-### 4. **Green Outline**
+### 4. 🟢 Green Outline
 - Success and growth theme
-- Best for: Correct answers, science/ecology topics, "go" indicators
+- **Best for:** Correct answers, science/ecology topics, "go" indicators
 
-### 5. **Yellow Outline**
+### 5. 🟡 Yellow Outline
 - Highlight and emphasis
-- Best for: Key vocabulary, focus words, important terms
+- **Best for:** Key vocabulary, focus words, important terms
 
-### 6. **Light Blue Concrete**
+### 6. 🔷 Light Blue Concrete
 - High-contrast pastel surface
-- Best for: Large word walls, readability at distance
+- **Best for:** Large word walls, readability at distance
 
-### 7. **Dark Oak**
+### 7. 🟤 Dark Oak
 - Dark wood aesthetic
-- Best for: Chalkboard-style displays (use with light text), classic look
+- **Best for:** Chalkboard-style displays (use with light text), classic look
 
-### 8. **Pale Oak**
+### 8. 🟫 Pale Oak
 - Warm neutral tone
-- Best for: Narrative activities, language arts, story building
+- **Best for:** Narrative activities, language arts, story building
 
-### 9. **Rainbow**
+### 9. 🌈 Rainbow
 - Colorful celebratory design
-- Best for: Celebrations, creativity activities, diversity themes, team events
+- **Best for:** Celebrations, creativity activities, diversity themes, team events
 
-**Example use:** In a grammar lesson, use blue blocks for nouns, red for verbs, green for adjectives, and yellow for adverbs.
+</details>
 
 ---
 
 ## 📦 Installation
+
+> [!IMPORTANT]
+> The core Educator Tools pack must be installed and activated first. Extensions require the main pack to function.
 
 ### Requirements
 
@@ -99,7 +152,10 @@ Every character is available across **9 distinct themed backgrounds**, allowing 
 ✅ **Minecraft Education Edition** (same version as core pack)
 ✅ **Compatible device** (Windows, Mac, iPad, Chromebook)
 
-### Installation Steps
+<details>
+<summary><strong>Method 1: Quick Install (Recommended)</strong></summary>
+
+### Quick Install Steps
 
 1. **Download the Extension**
    - Visit [Educator Tools Releases](https://github.com/ShapescapeMC/Educator-Tools/releases)
@@ -125,145 +181,224 @@ Every character is available across **9 distinct themed backgrounds**, allowing 
 
 ![More Letter Blocks in inventory](images/more-letter-blocks-inventory.png)
 
+</details>
+
+<details>
+<summary><strong>Method 2: Manual Install</strong></summary>
+
+### Manual Installation Steps
+
+If double-clicking doesn't work, you can manually import:
+
+1. **Extract the Files**
+   - Rename `.mcaddon` to `.zip`
+   - Extract the archive
+
+2. **Locate Minecraft Folders**
+   - Windows: `%localappdata%\Packages\Microsoft.MinecraftEducationEdition_[...]\LocalState\games\com.mojang\`
+   - Mac: `~/Library/Application Support/minecraftpe/`
+   - iOS: Use a file manager app
+
+3. **Copy Files**
+   - Copy behavior pack to `behavior_packs/` folder
+   - Copy resource pack to `resource_packs/` folder
+
+4. **Activate in World**
+   - Launch Minecraft Education
+   - Create/edit world
+   - Activate both packs in world settings
+
+</details>
+
 ---
 
 ## 🕹️ Using in the Classroom
 
+> [!TIP]
+> Create pre-organized storage stations with item frames or labeled chests for each theme. This makes it easy for students to grab the blocks they need for specific activities.
+
 ### Accessing Blocks
 
-**Method 1: Search by Character**
+<details>
+<summary><strong>🔍 Method 1: Search by Character</strong></summary>
+
 1. Open Creative inventory (E key)
 2. Click Search tab
 3. Type the character you need (e.g., "accent", "euro", "pi")
 4. Results show all matching blocks across all themes
 
-**Method 2: Search by Theme**
+**Example searches:**
+- "accent" → All accented letters
+- "pi" → π symbol in all themes
+- "checkmark" → ✓ symbols
+
+</details>
+
+<details>
+<summary><strong>🎨 Method 2: Search by Theme</strong></summary>
+
 1. Open Creative inventory
 2. Search for theme name ("rainbow", "blue outline", etc.)
 3. Browse all characters in that theme
 
-**Method 3: Pre-organized Storage**
+**Theme search terms:**
+- "rainbow" → All rainbow-themed blocks
+- "blue outline" → All blue outline blocks
+- "dark oak" → All dark oak themed blocks
+
+</details>
+
+<details>
+<summary><strong>📦 Method 3: Pre-organized Storage</strong></summary>
+
 - Use item frames or labeled chests to organize themed sets
 - Create "stations" with specific themes for activities
 - Example: Math station has blue outline blocks, Reading station has yellow outline blocks
 
 ![Organized storage example](images/letter-blocks-storage.png)
 
+</details>
+
 ---
 
 ## 🧪 Classroom Activity Ideas
 
-### Language Arts
+<details>
+<summary><strong>📖 Language Arts Activities</strong></summary>
 
-**Color-Coded Grammar**
+### Color-Coded Grammar
 - Use different background themes for different parts of speech
 - Blue = Nouns, Red = Verbs, Green = Adjectives, Yellow = Adverbs
 - Students build color-coded sentences
 
-**Multilingual Word Walls**
+### Multilingual Word Walls
 - Display vocabulary in multiple languages side-by-side
 - Use accented characters for authentic spelling
 - Example: "HELLO" (English) | "HOLA" (Spanish) | "BONJOUR" (French)
 
-**Spelling & Phonics**
+### Spelling & Phonics
 - Color-code vowels vs. consonants using two themes
 - Use rainbow blocks for "word of the day"
 - Create themed sections for different phonetic patterns
 
-### Mathematics
+</details>
 
-**Operation Stations**
+<details>
+<summary><strong>🧮 Mathematics Activities</strong></summary>
+
+### Operation Stations
 - Red theme = Addition problems
 - Blue theme = Subtraction problems
 - Green theme = Multiplication problems
 - Yellow theme = Division problems
 
-**Advanced Math Symbols**
+### Advanced Math Symbols
 - Build equations with Greek letters (π, Σ, Δ)
 - Use proper math operators (√, ≤, ≥, ≠)
 - Create visual representations of formulas
 
-**Fraction & Decimal Work**
+### Fraction & Decimal Work
 - Use specialized fraction symbols
 - Build decimal representations
 - Create number line displays
 
-### Team Activities
+</details>
 
-**Team Color Assignment**
+<details>
+<summary><strong>👥 Team Activities</strong></summary>
+
+### Team Color Assignment
 - Each team gets a specific background theme
 - Teams build with "their color" blocks
 - Easy visual identification of team work
 
-**Collaborative Building**
+### Collaborative Building
 - Different themes for different clauses in complex sentences
 - Color-coded story building (intro, middle, conclusion)
 - Visual organization of group projects
 
-### Assessment
+</details>
 
-**Correct/Incorrect Indicators**
+<details>
+<summary><strong>✅ Assessment Activities</strong></summary>
+
+### Correct/Incorrect Indicators
 - Green blocks with ✓ for correct answers
 - Red blocks with ✗ for incorrect answers
 - Students place blocks to answer questions
 
-**Self-Check Stations**
+### Self-Check Stations
 - Build problems with one theme
 - Students build answers with another theme
 - Answer key uses checkmark blocks
 
 ![Assessment activity example](images/assessment-blocks.png)
 
+</details>
+
 ---
 
 ## ⚙️ Best Practices & Tips
 
-### Visual Design
+<details>
+<summary><strong>🎨 Visual Design Tips</strong></summary>
 
-**Contrast for Readability:**
+### Contrast for Readability
 - Test visibility under different Minecraft lighting (day, night, torches)
 - Dark Oak theme works best with light-colored text
 - Light themes (Pale Oak, Light Blue Concrete) work with darker text
 
-**Avoid Visual Overload:**
+### Avoid Visual Overload
 - Don't use too many themes in one small area
 - Stick to 2-3 themes per activity for clarity
 - Use Blank theme as a neutral "separator"
 
-**Accessibility Considerations:**
+### Accessibility Considerations
 - High-contrast themes (Green, Blue, Yellow outlines) are better for dyslexia-friendly layouts
 - Avoid red/green combinations for colorblind students
 - Test displays from student viewing distance
 
-### Performance
+</details>
 
-**Large Displays:**
+<details>
+<summary><strong>⚡ Performance Tips</strong></summary>
+
+### Large Displays
 - Hundreds of letter blocks in one area can affect lower-end devices
 - Segment very large word walls into sections
 - Use Blank theme for less visual processing load
 
-**Backup Important Work:**
+### Backup Important Work
 - Large instructional boards are valuable
 - Export world copies regularly
 - Take screenshots of completed displays
 
-### Organization
+</details>
 
-**Storage Systems:**
+<details>
+<summary><strong>📦 Organization Tips</strong></summary>
+
+### Storage Systems
 - Create themed chests for each background style
 - Label with item frames showing example blocks
 - Pre-stage blocks for specific activities
 
-**Activity Preparation:**
+### Activity Preparation
 - Set up themed block "kits" in advance
 - Use [Inventory Management](Student-Management-Tools#-inventory-management) to distribute to students
 - Keep frequently-used characters easily accessible
+
+</details>
 
 ---
 
 ## 🔁 Combining with Other Content
 
-### Custom Letter Blocks
+> [!NOTE]
+> The extension adds to the Letter Blocks library - it doesn't replace anything. All your existing blocks continue to work perfectly.
+
+<details>
+<summary><strong>🎨 Custom Letter Blocks</strong></summary>
 
 The extension works seamlessly with custom letter blocks you create yourself.
 
@@ -272,7 +407,10 @@ The extension works seamlessly with custom letter blocks you create yourself.
 - Keep background styles consistent within a learning activity
 - See [Advanced Letter Blocks Configuration](Advanced-Letter-Blocks-Configuration) for creating custom blocks
 
-### Core Letter Blocks
+</details>
+
+<details>
+<summary><strong>🔤 Core Letter Blocks</strong></summary>
 
 All core Letter Blocks continue to work normally. The extension **adds to** the library, it doesn't replace anything.
 
@@ -281,6 +419,8 @@ All core Letter Blocks continue to work normally. The extension **adds to** the 
 - ✅ All new letter blocks from the extension
 - ✅ All custom letter blocks you create
 - ✅ Everything works together without conflicts
+
+</details>
 
 ---
 
@@ -303,7 +443,8 @@ All core Letter Blocks continue to work normally. The extension **adds to** the 
 
 ## 🎓 Teaching Scenarios
 
-### Scenario 1: Multilingual Elementary Class
+<details>
+<summary><strong>🌍 Scenario 1: Multilingual Elementary Class</strong></summary>
 
 **Goal:** Build vocabulary walls in English, Spanish, and French
 
@@ -315,7 +456,10 @@ All core Letter Blocks continue to work normally. The extension **adds to** the 
 
 **Result:** Clear visual distinction between languages, authentic spelling
 
-### Scenario 2: Advanced Math Class
+</details>
+
+<details>
+<summary><strong>🧮 Scenario 2: Advanced Math Class</strong></summary>
 
 **Goal:** Teach algebraic formulas with proper mathematical notation
 
@@ -326,7 +470,10 @@ All core Letter Blocks continue to work normally. The extension **adds to** the 
 
 **Result:** Professional-looking math displays, proper mathematical communication
 
-### Scenario 3: Grammar Lesson
+</details>
+
+<details>
+<summary><strong>📝 Scenario 3: Grammar Lesson</strong></summary>
 
 **Goal:** Teach sentence structure with parts of speech
 
@@ -338,11 +485,14 @@ All core Letter Blocks continue to work normally. The extension **adds to** the 
 
 **Result:** Visual, color-coded sentence analysis students can build and manipulate
 
+</details>
+
 ---
 
 ## Troubleshooting
 
-### Extension blocks don't appear
+<details>
+<summary><strong>❌ Extension blocks don't appear</strong></summary>
 
 **Solutions:**
 - Verify **core Educator Tools** is activated first
@@ -350,7 +500,10 @@ All core Letter Blocks continue to work normally. The extension **adds to** the 
 - Leave and rejoin the world
 - Search specifically for theme names in Creative inventory
 
-### Can't find a specific character
+</details>
+
+<details>
+<summary><strong>🔍 Can't find a specific character</strong></summary>
 
 **Solutions:**
 - Search by character name ("euro", "pi", "checkmark")
@@ -358,7 +511,10 @@ All core Letter Blocks continue to work normally. The extension **adds to** the 
 - Check if the character is in the core pack vs. extension
 - Browse by theme to see all available characters
 
-### Themes look wrong or corrupted
+</details>
+
+<details>
+<summary><strong>🎨 Themes look wrong or corrupted</strong></summary>
 
 **Solutions:**
 - Ensure Resource Pack is activated (not just Behavior Pack)
@@ -366,7 +522,10 @@ All core Letter Blocks continue to work normally. The extension **adds to** the 
 - Re-import the extension
 - Check Minecraft Education version compatibility
 
-### Performance issues with large displays
+</details>
+
+<details>
+<summary><strong>⚡ Performance issues with large displays</strong></summary>
 
 **Solutions:**
 - Reduce render distance in settings
@@ -374,9 +533,14 @@ All core Letter Blocks continue to work normally. The extension **adds to** the 
 - Use simpler themes (Blank) for background areas
 - Close other applications
 
+</details>
+
 ---
 
 ## Uninstalling the Extension
+
+> [!WARNING]
+> All blocks from this extension will be removed from your world. Any displays you built with extension blocks will lose those blocks. Take screenshots of important displays before uninstalling.
 
 If you want to remove the extension:
 
@@ -384,10 +548,6 @@ If you want to remove the extension:
 2. **Go to Behavior Packs (and Resource Packs)**
 3. **Click the "-" button** next to "More Letter Blocks"
 4. **Save changes**
-
-**⚠️ Warning:** All blocks from this extension will be **removed from your world**. Any displays you built with extension blocks will lose those blocks.
-
-**Before uninstalling:** Take screenshots of important displays if you want to preserve the visual design.
 
 ---
 

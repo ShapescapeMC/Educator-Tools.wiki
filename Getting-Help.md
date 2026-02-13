@@ -4,9 +4,23 @@ Need assistance with Educator Tools? Here's how to get support.
 
 ---
 
-## Before Asking for Help
+## Table of Contents
 
-Try these steps first - they solve most problems:
+- [🔍 Before Asking for Help](#-before-asking-for-help)
+- [📚 Quick Help Resources](#-quick-help-resources)
+- [🐛 Reporting Problems](#-reporting-problems)
+- [💡 Feature Requests](#-feature-requests)
+- [💬 Getting Community Help](#-getting-community-help)
+- [📧 Direct Support](#-direct-support)
+- [🤝 Contributing to Educator Tools](#-contributing-to-educator-tools)
+- [⏱️ Response Times](#️-response-times)
+
+---
+
+## 🔍 Before Asking for Help
+
+> [!TIP]
+> Try these steps first - they solve most problems!
 
 1. **Check the [FAQ and Troubleshooting](FAQ-and-Troubleshooting)** - Your question might already be answered
 2. **Read the relevant guide** - Review the documentation for the tool you're using
@@ -16,20 +30,23 @@ Try these steps first - they solve most problems:
 
 ---
 
-## Quick Help Resources
+## 📚 Quick Help Resources
 
-### Documentation (You Are Here!)
+### 📖 Documentation (You Are Here!)
 - **[Quick Start Guide](Quick-Start-Guide)** - Get started in 5 minutes
 - **[Essential Tools](Essential-Tools)** - Learn the most important features
 - **[FAQ and Troubleshooting](FAQ-and-Troubleshooting)** - Common problems and solutions
 - **[Glossary](Glossary)** - Understand Minecraft terminology
 
-### Video Tutorials (Coming Soon)
+### 🎥 Video Tutorials (Coming Soon)
 Video guides and demonstrations will be added in the future.
 
 ---
 
-## Reporting Problems
+## 🐛 Reporting Problems
+
+> [!NOTE]
+> Use bug reports when something isn't working correctly or you encounter errors.
 
 If you found a bug or something isn't working correctly:
 
@@ -47,6 +64,9 @@ If someone already reported it:
 If your problem isn't listed, create a new issue:
 
 **Go to:** [Create New Issue](https://github.com/ShapescapeMC/Educator-Tools/issues/new)
+
+> [!IMPORTANT]
+> **Include detailed information** - the more details you provide, the faster we can fix the problem!
 
 **Include this information:**
 
@@ -66,11 +86,15 @@ If your problem isn't listed, create a new issue:
 2. Be as specific as possible
 3. Example: "Open Educator Toolbox → Click Teleport → Select 'All Players' → Click..."
 
+> [!TIP]
+> **Screenshots and videos help tremendously!** A picture is worth a thousand words. Consider recording a short video showing the problem in action.
+
 **Screenshots or Videos:**
 - Include screenshots if possible (helps us understand the problem faster)
 - Videos are even better for complex issues
 
-**Example issue:**
+<details>
+<summary><strong>📋 Example Bug Report</strong></summary>
 
 > **Title:** Timer Boss Bar doesn't appear for students
 >
@@ -95,9 +119,14 @@ If your problem isn't listed, create a new issue:
 > [Attach screenshot showing timer on teacher screen]
 > [Attach screenshot from student showing no timer]
 
+</details>
+
 ---
 
-## Feature Requests
+## 💡 Feature Requests
+
+> [!NOTE]
+> Use feature requests to suggest new tools, improvements, or enhancements to existing features.
 
 Have an idea for a new tool or improvement?
 
@@ -116,6 +145,9 @@ If someone already suggested it:
 
 **Label it:** Feature Request
 
+> [!TIP]
+> **Describe your classroom scenario!** Explain the teaching problem you're trying to solve - this helps us design the best solution.
+
 **Include:**
 
 **What feature do you want?**
@@ -132,7 +164,8 @@ If someone already suggested it:
 - Include where it would appear in the menus
 - Provide step-by-step usage example
 
-**Example feature request:**
+<details>
+<summary><strong>📋 Example Feature Request</strong></summary>
 
 > **Title:** Add "Mute Student" feature to prevent chat spam
 >
@@ -152,56 +185,51 @@ If someone already suggested it:
 > **Use case:**
 > During presentations, mute all students except the presenter. During independent work, mute individual students who are being disruptive.
 
----
-
-## Getting Community Help
-
-### GitHub Discussions (Recommended)
-
-For questions, tips, and discussions with other teachers:
-
-**Visit:** [GitHub Discussions](https://github.com/ShapescapeMC/Educator-Tools/discussions)
-
-**Good for:**
-- "How do I...?" questions
-- Teaching strategy discussions
-- Sharing classroom activities
-- Getting advice from other educators
-- Feature discussions before requesting
-
-### Search existing discussions
-
-Before starting a new discussion, search to see if someone already asked your question.
+</details>
 
 ---
 
-## Direct Support
+## � Getting Community Help
 
-For urgent issues or private concerns:
+Can't find an answer in the documentation? Ask the community!
 
-**Not yet available** - Currently, all support is through GitHub Issues and Discussions.
+> [!TIP]
+> **Direct support is not available**, but you can get help from experienced educators and community members who use Educator Tools.
 
-In the future, we may add:
-- Email support
-- Community forums
-- Discord server
+### 🎮 Minecraft Teacher's Lounge (Facebook)
 
-Check back for updates!
+**Facebook Group:** Minecraft Teacher's Lounge
+- Active community of educators using Minecraft in classrooms
+- Ask questions and share experiences with other teachers
+- Get tips and activity ideas from the community
+
+### 💬 Minecraft Education Discord
+
+**Discord Server:** Minecraft Education Community
+- Real-time chat with educators and Minecraft experts
+- Channels dedicated to different topics and tools
+- Quick answers from experienced community members
+- Share resources and classroom activities
+
+**To join:** Look for the official Minecraft Education Discord server
+
+> [!NOTE]
+> When asking for help in community spaces, include details about your problem (what you tried, what happened, your Minecraft version) to get the best answers!
 
 ---
 
-## Contributing to Educator Tools
+## 🤝 Contributing to Educator Tools
 
 Want to help improve Educator Tools?
 
-### For Non-Developers
+### 👥 For Non-Developers
 
-- **Report bugs** - Help us find and fix problems
-- **Request features** - Share your ideas
-- **Improve documentation** - Suggest clearer wording or missing information
-- **Share activities** - Post your classroom activities using Educator Tools
+- 🐛 **Report bugs** - Help us find and fix problems
+- 💡 **Request features** - Share your ideas
+- 📝 **Improve documentation** - Suggest clearer wording or missing information
+- 🎓 **Share activities** - Post your classroom activities using Educator Tools
 
-### For Developers
+### 👨‍💻 For Developers
 
 See the [Developer Documentation](Developer-Documentation) for information on:
 - Contributing code
@@ -211,15 +239,16 @@ See the [Developer Documentation](Developer-Documentation) for information on:
 
 ---
 
-## Response Times
+## ⏱️ Response Times
 
-**Issue Reports:** We try to respond within 7 days
+> [!NOTE]
+> Educator Tools is a community project. Response times may vary based on complexity and available maintainer time.
 
-**Feature Requests:** May take longer to evaluate and implement
+**🐛 Issue Reports:** We try to respond within 7 days
 
-**Urgent Bugs:** Critical bugs affecting many users get priority
+**💡 Feature Requests:** May take longer to evaluate and implement
 
-**Note:** Educator Tools is a community project. Response times may vary.
+**🚨 Urgent Bugs:** Critical bugs affecting many users get priority
 
 ---
 

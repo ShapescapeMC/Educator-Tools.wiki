@@ -4,30 +4,51 @@
 
 Educator Tools helps teachers control their virtual classroom with easy-to-use tools for teleporting students, managing teams, creating timed activities, and much more - all without needing to learn complex commands.
 
+> [!NOTE]
+> **New to Minecraft Education?** Don't worry! This wiki is written for teachers, not programmers. Everything is explained in simple, non-technical language.
+
+## Table of Contents
+
+- [📘 For Teachers (Start Here!)](#-for-teachers-start-here)
+  - [🚀 Getting Started](#-getting-started)
+  - [🎯 Learn the Tools](#-learn-the-tools)
+  - [🔤 Letter Blocks](#-letter-blocks)
+  - [🧩 Extensions](#-extensions)
+  - [❓ Help & Support](#-help--support)
+  - [📋 Quick Reference](#-quick-reference)
+- [🔧 For Developers](#-for-developers)
+- [📚 Additional Resources](#-additional-resources)
+
 ---
 
 ## 📘 For Teachers (Start Here!)
 
 ### 🚀 Getting Started
 
+> [!TIP]
+> **Complete beginner?** Follow this path: [Introduction](Introduction) → [Installation](Installation) → [Quick Start Guide](Quick-Start-Guide) → [Essential Tools](Essential-Tools)
+
 New to Educator Tools? Start with these guides:
 
-- **[What is Educator Tools?](Introduction)** - Learn what this pack can do for your classroom
-- **[Installation Guide](Installation)** - Get Educator Tools installed in 3 simple steps
-- **[Quick Start Guide](Quick-Start-Guide)** - Up and running in 5 minutes
+1. **[What is Educator Tools?](Introduction)** - Learn what this pack can do for your classroom
+2. **[Installation Guide](Installation)** - Get Educator Tools installed in 3 simple steps
+3. **[Quick Start Guide](Quick-Start-Guide)** - Up and running in 5 minutes
 
 ### 🎯 Learn the Tools
 
+> [!IMPORTANT]
+> **Start with Essential Tools!** These 5 features (Custom Nicknames, Assignments, Focus Mode, Lock Players, Letter Blocks) are the most important and offer unique educational capabilities you won't find anywhere else.
+
 **Begin here:**
-- **[Essential Tools](Essential-Tools)** - Master the 5 most important tools first
+- 🎯 **[Essential Tools](Essential-Tools)** - Master the 5 most important tools first
 
 **Then explore by category:**
-- **[Student Management Tools](Student-Management-Tools)** - Teleport, gamemode, teams, inventory
-- **[Classroom Control Tools](Classroom-Control-Tools)** - Focus mode, timers, assignments, nicknames
-- **[World Management Tools](World-Management-Tools)** - Time, weather, world settings, restrictions
+- 👥 **[Student Management Tools](Student-Management-Tools)** - Teleport, gamemode, teams, inventory
+- 🎓 **[Classroom Control Tools](Classroom-Control-Tools)** - Focus mode, timers, assignments, nicknames
+- 🌍 **[World Management Tools](World-Management-Tools)** - Time, weather, world settings, restrictions
 
 **Or see everything:**
-- **[Educator Toolbox - All Features](Educator-Toolbox)** - Complete reference guide
+- 📖 **[Educator Toolbox - All Features](Educator-Toolbox)** - Complete reference guide
 
 ### 🔤 Letter Blocks
 

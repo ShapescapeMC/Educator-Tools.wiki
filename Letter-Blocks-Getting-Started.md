@@ -2,13 +2,25 @@
 
 Letter Blocks are special building blocks that display letters, numbers, and symbols. They're perfect for creating words, equations, signs, and educational displays in your Minecraft world.
 
+## 📑 Table of Contents
+
+- [What are Letter Blocks?](#what-are-letter-blocks)
+- [What's Included](#whats-included)
+- [How to Get Letter Blocks](#how-to-get-letter-blocks)
+- [How to Use Letter Blocks](#how-to-use-letter-blocks)
+- [Basic Building Tips](#basic-building-tips)
+- [Quick Ideas to Try](#quick-ideas-to-try)
+- [Common Questions](#common-questions)
+- [Next Steps](#next-steps)
+
 ---
 
 ## What are Letter Blocks?
 
-Letter Blocks are Minecraft blocks with letters, numbers, or symbols on them. Instead of being made of wood or stone, each block shows a character. You can place them like regular blocks to spell words, create math problems, or make signs.
-
-**Think of them as:** Physical Scrabble tiles or alphabet blocks that you can build with in 3D space.
+> [!NOTE]
+> Letter Blocks are Minecraft blocks with letters, numbers, or symbols on them. Instead of being made of wood or stone, each block shows a character. You can place them like regular blocks to spell words, create math problems, or make signs.
+>
+> **Think of them as:** Physical Scrabble tiles or alphabet blocks that you can build with in 3D space.
 
 ![Letter blocks spelling a word](images/letter-blocks-example.png)
 
@@ -16,24 +28,44 @@ Letter Blocks are Minecraft blocks with letters, numbers, or symbols on them. In
 
 ## What's Included
 
-### Letters
-- **Uppercase:** A, B, C, D... Z
-- **Lowercase:** a, b, c, d... z
+<details>
+<summary>🔤 <strong>Letters</strong> - Click to expand character list</summary>
 
-### Numbers
+- **Uppercase:** A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T, U, V, W, X, Y, Z
+- **Lowercase:** a, b, c, d, e, f, g, h, i, j, k, l, m, n, o, p, q, r, s, t, u, v, w, x, y, z
+
+</details>
+
+<details>
+<summary>🔢 <strong>Numbers</strong> - Click to expand character list</summary>
+
 - **Digits:** 0, 1, 2, 3, 4, 5, 6, 7, 8, 9
 
-### Math Symbols
+</details>
+
+<details>
+<summary>➕ <strong>Math Symbols</strong> - Click to expand character list</summary>
+
 - **Operators:** + (plus), - (minus), × (multiply), ÷ (divide), = (equals)
 
-### Punctuation
+</details>
+
+<details>
+<summary>📝 <strong>Punctuation</strong> - Click to expand character list</summary>
+
 - **Common marks:** . (period), , (comma), ? (question mark), ! (exclamation point)
 
-### Special Characters
+</details>
+
+<details>
+<summary>⭐ <strong>Special Characters</strong> - Click to expand character list</summary>
+
 - **Checkmarks:** ✓ (correct)
 - **Crosses:** ✗ (incorrect)
 - **Arrows:** → ↑ ↓ ←
 - **Currency:** $ (dollar), € (euro)
+
+</details>
 
 **Total:** Hundreds of blocks covering almost any character you might need!
 
@@ -43,7 +75,10 @@ Letter Blocks are Minecraft blocks with letters, numbers, or symbols on them. In
 
 ## How to Get Letter Blocks
 
-### Method 1: Creative Mode Inventory (Easiest)
+> [!IMPORTANT]
+> Letter Blocks require **Creative Mode** to access from the inventory. Make sure you're in Creative Mode before trying to get letter blocks.
+
+### 🎨 Method 1: Creative Mode Inventory (Easiest)
 
 1. Make sure you're in **Creative Mode**
    - See [Gamemode Guide](Essential-Tools#-change-gamemode) if you need to switch
@@ -56,7 +91,7 @@ Letter Blocks are Minecraft blocks with letters, numbers, or symbols on them. In
 
 ![Finding letter blocks in Creative inventory](images/find-letter-blocks-creative.png)
 
-### Method 2: Educator Tools Menu
+### 🧰 Method 2: Educator Tools Menu
 
 1. Right-click the **Educator Toolbox** in your hotbar
 2. Look for **Letter and Number Blocks** option (if available)
@@ -68,14 +103,14 @@ Letter Blocks are Minecraft blocks with letters, numbers, or symbols on them. In
 
 ## How to Use Letter Blocks
 
-### Placing Blocks
+### 📍 Placing Blocks
 
 1. Select a letter block in your hotbar (bottom row of inventory)
 2. Look at the surface where you want to place it
 3. Right-click (or tap on mobile) to place the block
 4. The letter block appears as a 1×1×1 cube with the character visible
 
-### Building Words
+### 🔤 Building Words
 
 To spell a word like "HELLO":
 
@@ -85,30 +120,33 @@ To spell a word like "HELLO":
 4. Continue placing L, L, O in a row
 5. You now have "HELLO" spelled out!
 
-**💡 Tip:** Place blocks at eye level or higher so they're easy to read. You can stack them or arrange them in any pattern.
+> [!TIP]
+> Place blocks at eye level or higher so they're easy to read. You can stack them or arrange them in any pattern for creative displays.
 
 ![Building the word HELLO with letter blocks](gifs/build-word-demo.gif)
 
-### Breaking/Removing Blocks
+### 🔨 Breaking/Removing Blocks
 
 - **Creative Mode:** One click breaks the block instantly
 - **Survival Mode:** Hold click to break the block (takes longer)
 - Broken blocks drop as items you can pick up and reuse
 
-### Stacking and Arranging
+### 📐 Stacking and Arranging
 
-Letter blocks are just like regular Minecraft blocks:
-- ✅ Stack them vertically (great for tall signs)
-- ✅ Place them in rows (spell words horizontally)
-- ✅ Arrange them in grids (create crossword-style layouts)
-- ✅ Build 3D shapes with them
-- ✅ Place them on walls, floors, ceilings - any surface
+> [!TIP]
+> Letter blocks work just like regular Minecraft blocks. Here are the best practices for arranging them:
+>
+> - ✅ Stack them vertically (great for tall signs)
+> - ✅ Place them in rows (spell words horizontally)
+> - ✅ Arrange them in grids (create crossword-style layouts)
+> - ✅ Build 3D shapes with them
+> - ✅ Place them on walls, floors, ceilings - any surface
 
 ---
 
 ## Basic Building Tips
 
-### For Words and Sentences
+### 📝 For Words and Sentences
 
 **Horizontal lines:**
 - Easy to read from left to right
@@ -127,7 +165,7 @@ Letter blocks are just like regular Minecraft blocks:
 
 ![Different layout examples](images/letter-block-layouts.png)
 
-### For Math Problems
+### 🔢 For Math Problems
 
 **Horizontal equations:**
 ```
@@ -144,9 +182,10 @@ Place blocks in a row: [2] [+] [2] [=] [4]
 ```
 Stack blocks vertically for traditional math format
 
-**💡 Tip:** Use arrow blocks (→) to show "solve this" or point to answers
+> [!TIP]
+> Use arrow blocks (→) to show "solve this" or point to answers
 
-### For Signs and Labels
+### 🪧 For Signs and Labels
 
 **Simple signs:**
 - Spell words like "ENTRANCE," "EXIT," "LIBRARY"
@@ -168,73 +207,126 @@ Stack blocks vertically for traditional math format
 
 ## Quick Ideas to Try
 
-### Beginner Activities
+<details>
+<summary>🌟 <strong>Beginner Activities</strong> - Click to expand</summary>
 
-**1. Spell Your Name**
+**1. Spell Your Name** 📛
 - Get the letter blocks for your name
 - Place them in a row
 - Try using different colors or arranging them creatively
 
-**2. Simple Math**
+**2. Simple Math** ➕
 - Build "1 + 1 = 2"
 - Try a subtraction problem
 - Create a times table display
 
-**3. Make a Sign**
+**3. Make a Sign** 🪧
 - Spell "WELCOME"
 - Place it at the entrance of your build
 - Experiment with different layouts
 
-### Intermediate Activities
+</details>
 
-**4. Build a Sentence**
+<details>
+<summary>⭐ <strong>Intermediate Activities</strong> - Click to expand</summary>
+
+**4. Build a Sentence** 📝
 - Use letters and punctuation to make a complete sentence
 - Example: "HELLO WORLD!"
 - Remember spaces between words (leave empty blocks)
 
-**5. Create a Word Wall**
+**5. Create a Word Wall** 🧱
 - Pick a theme (animals, colors, shapes)
 - Build multiple related words
 - Arrange them in an interesting pattern
 
-**6. Math Challenge Board**
+**6. Math Challenge Board** 🎯
 - Build several math problems
 - Leave the answers blank
 - Have students add the answer blocks
+
+</details>
+
+<details>
+<summary>💡 <strong>Common Use Cases</strong> - Click to expand</summary>
+
+**Classroom Labeling:**
+- Label different areas of your Minecraft classroom
+- Create station names for learning centers
+- Build direction signs for navigation
+
+**Vocabulary Displays:**
+- Spell out vocabulary words students are learning
+- Create word families or spelling patterns
+- Build sight words for early learners
+
+**Math Practice:**
+- Display equations for students to solve
+- Create number lines or counting sequences
+- Build multiplication tables or fractions
+
+**Creative Writing:**
+- Build story prompts or writing starters
+- Create word banks for creative projects
+- Display famous quotes or poetry
+
+</details>
 
 ---
 
 ## Common Questions
 
-**Q: Can I change the color or style of letter blocks?**
-A: The default blocks have one style. For custom styles and colors, see [More Letter Blocks Extension](Extensions-More-Letter-Blocks) for additional themed sets, or [Advanced Letter Blocks Configuration](Advanced-Letter-Blocks-Configuration) for making your own.
+<details>
+<summary>❓ <strong>Can I change the color or style of letter blocks?</strong></summary>
 
-**Q: How do I make spaces between words?**
-A: Leave empty blocks (don't place anything) between words, or use a plain colored block as a spacer.
+The default blocks have one style. For custom styles and colors, see [More Letter Blocks Extension](Extensions-More-Letter-Blocks) for additional themed sets, or [Advanced Letter Blocks Configuration](Advanced-Letter-Blocks-Configuration) for making your own.
 
-**Q: Can students use letter blocks?**
-A: Yes! In Creative Mode, all students can access letter blocks from their inventory. You can also give them specific blocks using [Inventory Management](Student-Management-Tools#-inventory-management).
+</details>
 
-**Q: Do letter blocks work in Survival Mode?**
-A: Yes, they work in all game modes. In Survival, students need to have the blocks in their inventory (you can't "craft" them - use Creative or teacher distribution).
+<details>
+<summary>❓ <strong>How do I make spaces between words?</strong></summary>
 
-**Q: What if I need a character that doesn't exist?**
-A: The default set includes most common letters, numbers, and symbols. For additional characters or custom fonts, see [More Letter Blocks Extension](Extensions-More-Letter-Blocks) or [Advanced Letter Blocks Configuration](Advanced-Letter-Blocks-Configuration).
+Leave empty blocks (don't place anything) between words, or use a plain colored block as a spacer.
+
+</details>
+
+<details>
+<summary>❓ <strong>Can students use letter blocks?</strong></summary>
+
+Yes! In Creative Mode, all students can access letter blocks from their inventory. You can also give them specific blocks using [Inventory Management](Student-Management-Tools#-inventory-management).
+
+</details>
+
+<details>
+<summary>❓ <strong>Do letter blocks work in Survival Mode?</strong></summary>
+
+Yes, they work in all game modes. In Survival, students need to have the blocks in their inventory (you can't "craft" them - use Creative or teacher distribution).
+
+</details>
+
+<details>
+<summary>❓ <strong>What if I need a character that doesn't exist?</strong></summary>
+
+The default set includes most common letters, numbers, and symbols. For additional characters or custom fonts, see [More Letter Blocks Extension](Extensions-More-Letter-Blocks) or [Advanced Letter Blocks Configuration](Advanced-Letter-Blocks-Configuration).
+
+</details>
 
 ---
 
 ## Next Steps
 
-Ready to explore more?
+### 🚀 Ready to explore more?
 
-- **[Letter Blocks Activities](Letter-Blocks-Activities)** - Classroom activity ideas and teaching tips
-- **[More Letter Blocks Extension](Extensions-More-Letter-Blocks)** - Expansion pack with 9 themed backgrounds and more characters
-- **[Advanced Letter Blocks Configuration](Advanced-Letter-Blocks-Configuration)** - Create your own custom letter blocks (advanced)
+- 🎯 **[Letter Blocks Activities](Letter-Blocks-Activities)** - Classroom activity ideas and teaching tips
+- 🎨 **[More Letter Blocks Extension](Extensions-More-Letter-Blocks)** - Expansion pack with 9 themed backgrounds and more characters
+- ⚙️ **[Advanced Letter Blocks Configuration](Advanced-Letter-Blocks-Configuration)** - Create your own custom letter blocks (advanced)
 
-Want to use other tools with Letter Blocks?
+### 🔧 Want to use other tools with Letter Blocks?
 
-- **[Inventory Management](Student-Management-Tools#-inventory-management)** - Give letter blocks to all students at once
-- **[Teleport](Student-Management-Tools#-teleport)** - Gather students to see a letter block display
-- **[Timer](Classroom-Control-Tools#-timer)** - Timed spelling or building challenges
+- 📦 **[Inventory Management](Student-Management-Tools#-inventory-management)** - Give letter blocks to all students at once
+- 📍 **[Teleport](Student-Management-Tools#-teleport)** - Gather students to see a letter block display
+- ⏱️ **[Timer](Classroom-Control-Tools#-timer)** - Timed spelling or building challenges
 
-**Need Help?** Check the [FAQ and Troubleshooting](FAQ-and-Troubleshooting) page.
+### ❓ Need Help?
+
+Check the [FAQ and Troubleshooting](FAQ-and-Troubleshooting) page.

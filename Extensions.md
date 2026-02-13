@@ -4,9 +4,24 @@ Extensions are optional add-ons that expand the functionality of Educator Tools 
 
 ---
 
-## What are Extensions?
+## Table of Contents
 
-Extensions are separate add-on packs that work alongside the core Educator Tools pack. They provide additional content without bloating the base installation, allowing teachers to choose only the features they need.
+- [❓ What are Extensions?](#-what-are-extensions)
+- [📦 Available Extensions](#-available-extensions)
+- [➕ Installing Extensions](#-installing-extensions)
+- [⚙️ Managing Extensions](#️-managing-extensions)
+- [🔗 Compatibility](#-compatibility)
+- [🔮 Future Extensions](#-future-extensions)
+- [🛠️ Creating Your Own Extensions](#️-creating-your-own-extensions)
+- [🔧 Troubleshooting Extensions](#-troubleshooting-extensions)
+- [💬 Support & Feedback](#-support--feedback)
+
+---
+
+## ❓ What are Extensions?
+
+> [!NOTE]
+> Extensions are separate add-on packs that work alongside the core Educator Tools pack. They provide additional content without bloating the base installation, allowing teachers to choose only the features they need.
 
 **Key characteristics:**
 - ✅ **Optional** - Install only what you want
@@ -16,7 +31,7 @@ Extensions are separate add-on packs that work alongside the core Educator Tools
 
 ---
 
-## Available Extensions
+## 📦 Available Extensions
 
 ### 🔤 More Letter Blocks
 
@@ -39,9 +54,10 @@ Expands the Letter Blocks feature with hundreds of additional characters, themed
 
 ---
 
-## Installing Extensions
+## ➕ Installing Extensions
 
-Extensions install the same way as the main Educator Tools pack:
+> [!TIP]
+> Extensions install the same way as the main Educator Tools pack - just download, double-click, and activate!
 
 ### Step 1: Download the Extension
 
@@ -67,21 +83,22 @@ Extensions install the same way as the main Educator Tools pack:
 
 ---
 
-## Managing Extensions
+## ⚙️ Managing Extensions
 
-### Do I need the core pack?
+### 🔧 Do I need the core pack?
 
-**Yes!** Extensions require the core Educator Tools pack to be installed and activated. Always install the main pack first, then add extensions.
+> [!IMPORTANT]
+> **Yes!** Extensions require the core Educator Tools pack to be installed and activated. Always install the main pack first, then add extensions.
 
 **Installation order:**
 1. Install and activate **Educator Tools** (core pack)
 2. Install and activate **Extension(s)** of your choice
 
-### Can I use multiple extensions together?
+### 🎯 Can I use multiple extensions together?
 
 **Yes!** Extensions are designed to work together. You can activate as many as you want without conflicts.
 
-### Can I remove an extension later?
+### ❌ Can I remove an extension later?
 
 **Yes!** Extensions can be deactivated or removed from your world at any time. Removing an extension won't affect the core pack or other extensions.
 
@@ -91,58 +108,64 @@ Extensions install the same way as the main Educator Tools pack:
 3. Click the **"-"** button next to the extension
 4. Save your changes
 
-**⚠️ Warning:** Removing an extension will remove all content it added. For example, removing "More Letter Blocks" will delete all themed letter blocks from the world.
+> [!WARNING]
+> Removing an extension will remove all content it added. For example, removing "More Letter Blocks" will delete all themed letter blocks from the world.
 
 ---
 
-## Compatibility
+## 🔗 Compatibility
 
-### Minecraft Education Version
+> [!IMPORTANT]
+> Extensions require the same Minecraft Education version as the core Educator Tools pack. Check the release notes for compatibility information.
+
+### 📱 Minecraft Education Version
 
 Extensions require the same Minecraft Education version as the core Educator Tools pack. Check the release notes for compatibility information.
 
-### Existing Worlds
+### 🌍 Existing Worlds
 
 Extensions can safely be added to existing worlds. They won't affect your builds or progress - they only add new content.
 
-### Custom Content
+### 🎨 Custom Content
 
 Extensions don't interfere with custom letter blocks or other custom content you've created. See [Advanced Letter Blocks Configuration](Advanced-Letter-Blocks-Configuration) for creating custom content alongside extensions.
 
 ---
 
-## Future Extensions
+## 🔮 Future Extensions
 
 We're planning to add more extensions in the future! Potential extensions include:
 
-🔮 **Possible future extensions:**
-- Science & Lab Equipment blocks
-- Historical & Cultural building sets
-- Programming & Computer Science tools
-- Art & Design elements
-- Music & Sound education tools
+**Possible future extensions:**
+- 🔬 Science & Lab Equipment blocks
+- 🏛️ Historical & Cultural building sets
+- 💻 Programming & Computer Science tools
+- 🎨 Art & Design elements
+- 🎵 Music & Sound education tools
 
 **Have an idea for an extension?**
-- Share it in [GitHub Discussions](https://github.com/ShapescapeMC/Educator-Tools/discussions)
-- Create a feature request on the [Issue Tracker](https://github.com/ShapescapeMC/Educator-Tools/issues)
+- 💬 Share it in [GitHub Discussions](https://github.com/ShapescapeMC/Educator-Tools/discussions)
+- 💡 Create a feature request on the [Issue Tracker](https://github.com/ShapescapeMC/Educator-Tools/issues)
 
 ---
 
-## Creating Your Own Extensions
+## 🛠️ Creating Your Own Extensions
 
-Advanced users and developers can create custom extensions for Educator Tools. This requires development knowledge and familiarity with Minecraft add-on development.
+> [!NOTE]
+> Advanced users and developers can create custom extensions for Educator Tools. This requires development knowledge and familiarity with Minecraft add-on development.
 
 **Resources for extension developers:**
-- **[Developer Documentation](Developer-Documentation)** - Learn the architecture
-- **[Development Setup](Development-Setup)** - Set up your environment
-- **[Advanced Letter Blocks Configuration](Advanced-Letter-Blocks-Configuration)** - Example of content extension
-- **[Contributing](Contributing)** - Submit your extension to the project
+- 📖 **[Developer Documentation](Developer-Documentation)** - Learn the architecture
+- 🔧 **[Development Setup](Development-Setup)** - Set up your environment
+- 🔤 **[Advanced Letter Blocks Configuration](Advanced-Letter-Blocks-Configuration)** - Example of content extension
+- 🤝 **[Contributing](Contributing)** - Submit your extension to the project
 
-**If you create an extension**, consider sharing it with the community! We welcome contributions that benefit educators worldwide.
+> [!TIP]
+> **If you create an extension**, consider sharing it with the community! We welcome contributions that benefit educators worldwide.
 
 ---
 
-## Troubleshooting Extensions
+## 🔧 Troubleshooting Extensions
 
 ### Extension doesn't appear in pack list
 
@@ -176,15 +199,15 @@ Advanced users and developers can create custom extensions for Educator Tools. T
 
 ---
 
-## Support & Feedback
+## 💬 Support & Feedback
 
 **Need help with extensions?**
-- **[FAQ and Troubleshooting](FAQ-and-Troubleshooting)** - Common problems
-- **[Getting Help](Getting-Help)** - How to get support
+- ❓ **[FAQ and Troubleshooting](FAQ-and-Troubleshooting)** - Common problems
+- 🆘 **[Getting Help](Getting-Help)** - How to get support
 
 **Have feedback on extensions?**
-- Share suggestions in [Discussions](https://github.com/ShapescapeMC/Educator-Tools/discussions)
-- Report bugs on the [Issue Tracker](https://github.com/ShapescapeMC/Educator-Tools/issues)
+- 💬 Share suggestions in [Discussions](https://github.com/ShapescapeMC/Educator-Tools/discussions)
+- 🐛 Report bugs on the [Issue Tracker](https://github.com/ShapescapeMC/Educator-Tools/issues)
 
 ---
 
