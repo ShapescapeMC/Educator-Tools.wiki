@@ -1,388 +1,222 @@
-The Educator Toolbox is the central hub for all classroom management tools in Educator Tools. This comprehensive guide covers all available features and their usage.
+# 🎮 Educator Toolbox - All Features
+
+The Educator Toolbox is your command center for classroom management in Minecraft Education. This guide provides an overview of all available tools.
+
+---
 
 ## Accessing the Educator Toolbox
 
-The Educator Toolbox is accessed via a special in-game item. Right-click or interact with the **Educator Toolbox** item in your hotbar to open the main menu.
+The Educator Toolbox is accessed via a special in-game item that appears automatically in your inventory.
+
+**How to open it:**
+1. Find the **Educator Toolbox** item in your hotbar (bottom row of your inventory)
+2. Right-click (or interact) with the item
+3. The main menu opens with all classroom management tools
+
+![Educator Toolbox item](images/toolbox-item.png)
 
 ### Teacher Access
 
-All teachers automatically receive the Educator Toolbox in their inventory. The toolbox cannot be removed from teacher inventories, but if it is somehow lost, it can be recovered from the Creative Mode inventory.
+✅ **All teachers automatically receive the Educator Toolbox** when they join the world
+✅ The toolbox cannot be removed from teacher inventories
+✅ If somehow lost, it can be recovered from the Creative Mode inventory (search for "Educator Toolbox")
 
-## Features Overview
+**Note:** Only teachers have access to the Educator Toolbox. Students can't use this item.
 
-The Educator Toolbox contains the following tools:
+---
 
-- [🚀 Teleport](#-teleport)
-- [🎮 Gamemode](#-gamemode)
-- [❤️ Manage Health](#%EF%B8%8F-manage-health)
-- [📋 Assignments](#-assignments)
-- [👁️ Focus Mode](#%EF%B8%8F-focus-mode)
-- [🔒 Lock Players](#-lock-players)
-- [⏰ Timer](#-timer)
-- [🏷️ Custom Nicknames](#%EF%B8%8F-custom-nicknames)
-- [👥 Teams Management](#-teams-management)
-- [🎒 Inventory Management](#-inventory-management)
-- [🌍 World Management](#-world-management)
+## Tools by Category
 
-## 🚀 Teleport
+All tools are organized into three main categories based on what they help you do:
 
-Teachers can instantly move students to maintain control during lessons. This tool requires at least 2 players to be online in the world.
+### 👥 [Student Management Tools](Student-Management-Tools)
 
-### How to Use
+Control where students are, what abilities they have, and what items they possess.
 
-1. Select **Teleport** from the main menu
-2. Choose the subject (who to teleport)
-3. Choose the target (where to teleport them)
+| Tool | Quick Description |
+|------|-------------------|
+| **Teleport** | Instantly move students to any location |
+| **Gamemode** | Change between Creative, Survival, Adventure, or Spectator modes |
+| **Teams Management** | Organize students into groups for better management |
+| **Inventory Management** | Give, copy, or clear student items |
 
-### Teleportation Options
+**[View Student Management Tools Guide →](Student-Management-Tools)**
 
-You can teleport individual players, entire teams, or all players simultaneously. The system supports moving teams as single units or targeting everyone at once for quick repositioning.
+---
 
-## 🎮 Gamemode
+### 🎓 [Classroom Control Tools](Classroom-Control-Tools)
 
-Quickly change game modes for students, teams, or yourself without using commands.
+Maintain focus, manage behavior, and create structured learning experiences.
 
-### Available Game Modes
+| Tool | Quick Description |
+|------|-------------------|
+| **Focus Mode** | Dim screens and show a message to get everyone's attention |
+| **Lock Players** | Restrict where students can move with invisible boundaries |
+| **Timer** | Create visible countdown timers for timed activities |
+| **Assignments** | Create tasks and collect student submissions |
+| **Custom Nicknames** | Let students personalize their display names |
 
-**Survival** mode allows players to gather resources and face challenges. **Creative** mode provides unlimited resources and free building capabilities. **Adventure** mode lets players explore but prevents block modification. **Spectator** mode enables observation without world interaction.
+**[View Classroom Control Tools Guide →](Classroom-Control-Tools)**
 
-### How to Use
+---
 
-1. Select **Gamemode** from the main menu
-2. Choose the target (player or team)
-3. Select the desired game mode
-4. Confirm the change
+### 🌍 [World Management Tools](World-Management-Tools)
 
-## ❤️ Manage Health
+Control the environment, time, weather, and game rules.
 
-Control player health, effects, and damage settings for individuals or teams.
+| Tool | Quick Description |
+|------|-------------------|
+| **Time & Weather** | Set daytime, night, clear skies, or rain instantly |
+| **World Settings** | Toggle mob spawning, keep inventory, difficulty, and more |
+| **Manage Health** | Control damage, hunger, and player health settings |
+| **Classroom Limitations** | Block specific items (TNT, arrows) and creatures |
 
-### Health Management Options
+**[View World Management Tools Guide →](World-Management-Tools)**
 
-#### Actions
+---
 
-**Heal** restores full health to selected players. **Clear Effects** removes all positive and negative effects. **Reset** returns all health settings to default values.
+## Quick Access Guides
 
-#### Settings
+### New to Educator Tools?
 
-**Enable Damage** toggles the ability to take damage. **Enable Hunger** controls hunger functionality. **Enable Effect Immunity** prevents players from receiving any effects, including positive ones.
+Start with these beginner-friendly guides:
 
-### How to Use
+- **[Quick Start Guide](Quick-Start-Guide)** - Get up and running in 5 minutes
+- **[Essential Tools](Essential-Tools)** - Master the 5 most important tools first
+- **[Installation](Installation)** - Step-by-step installation instructions
 
-1. Select **Manage Health** from the main menu
-2. Choose the target (player or team)
-3. Select the desired action or access **Settings** to modify damage/hunger rules
+### Common Tasks
 
-## 📋 Assignments
+Jump directly to how-to guides for common classroom tasks:
 
-A comprehensive assignment system with separate teacher and student interfaces.
+| Task | Tool to Use |
+|------|-------------|
+| Gather all students to one location | [Teleport](Student-Management-Tools#-teleport) |
+| Get everyone's attention | [Focus Mode](Classroom-Control-Tools#%EF%B8%8F-focus-mode) |
+| Make it daytime | [Time & Weather](World-Management-Tools#-time--weather-control) |
+| Give everyone the same materials | [Inventory Management](Student-Management-Tools#-inventory-management) |
+| Create a timed challenge | [Timer](Classroom-Control-Tools#-timer) |
+| Organize students into groups | [Teams Management](Student-Management-Tools#-teams-management) |
+| Prevent students from leaving an area | [Lock Players](Classroom-Control-Tools#-lock-players) |
+| Stop students from using TNT | [Classroom Limitations](World-Management-Tools#-classroom-limitations) |
+| Heal all students | [Manage Health](Essential-Tools#%EF%B8%8F-manage-health) |
+| Switch to Creative mode | [Gamemode](Essential-Tools#-change-gamemode) |
 
-### Teacher View
+---
 
-#### Creating Assignments
+## All Tools Alphabetically
 
-1. Select **Assignments** from the main menu
-2. Click **Create Assignment**
-3. Fill in the assignment details:
-   - **Name** → Assignment title
-   - **Description** → Detailed instructions
-   - **Icon** → Visual identifier (Iron Axe, Clownfish, Diamond, Egg, or Potato)
-   - **Notify Students** → Send chat notification when created
+Quick reference list of every tool in the Educator Toolbox:
 
-#### Managing Assignments
+- **Assignments** - [View Guide](Classroom-Control-Tools#-assignments)
+- **Custom Nicknames** - [View Guide](Classroom-Control-Tools#%EF%B8%8F-custom-nicknames)
+- **Focus Mode** - [View Guide](Classroom-Control-Tools#%EF%B8%8F-focus-mode)
+- **Gamemode** - [View Guide](Student-Management-Tools#-gamemode)
+- **Inventory Management** - [View Guide](Student-Management-Tools#-inventory-management)
+- **Lock Players** - [View Guide](Classroom-Control-Tools#-lock-players)
+- **Manage Health** - [View Guide](Essential-Tools#%EF%B8%8F-manage-health)
+- **Teams Management** - [View Guide](Student-Management-Tools#-teams-management)
+- **Teleport** - [View Guide](Student-Management-Tools#-teleport)
+- **Timer** - [View Guide](Classroom-Control-Tools#-timer)
+- **World Management** (Time, Weather, Settings, Limitations) - [View Guide](World-Management-Tools)
 
-View ongoing assignments and their submissions through **Active Assignments**. Access finished assignments via **Completed Assignments**. Mark assignments as finished using **Complete Assignment** to block new submissions.
+---
 
-#### Viewing Submissions
+## Tips for Using the Educator Toolbox
 
-When viewing an active assignment, you can see all student submissions with text and location data, teleport to submission locations for review, and complete the assignment to prevent further submissions.
+### Getting Started
 
-### Student View
+💡 **Don't try to learn everything at once** - Start with [Essential Tools](Essential-Tools) (Teleport, Focus Mode, Manage Health, Gamemode, Set Time to Day)
 
-Students see a simplified interface with an assignment list showing all active assignments. They can submit work with text and current location, and know their submission status without viewing their actual submissions.
+💡 **Practice in an empty world first** - Try out tools before using them with students
 
-## 👁️ Focus Mode
+💡 **Read the "When to use it" sections** - Learn which tool fits which classroom situation
 
-Disable player screens with custom messages for classroom attention management.
+### During Class
 
-### Features
+💡 **Keep the toolbox in your hotbar** - Put it in slot 1 for quick access (press 1 key)
 
-Focus Mode darkens player screens completely while displaying instructional text. Focused players become invulnerable and immobilized. When disabled, all player states (gamemode, position, etc.) are restored to their previous values. Teachers are never affected by Focus Mode. Note that chat cannot be disabled due to Minecraft limitations. Focus Mode settings can be applied to offline players and will take effect when they reconnect.
+💡 **Combine tools for powerful workflows** - Example: Use Focus Mode to explain an activity, then use Timer to track time, then Teleport to gather everyone at the end
 
-### Focus Mode Management
+💡 **Use Teams to save time** - Organize students into teams once, then target whole teams with other tools
 
-**Global Disable** instantly disables Focus Mode for all players, including offline players. **Individual Control** allows enabling/disabling for specific teams or players. Focus Mode settings persist for offline players and apply when they reconnect.
+### Common Mistakes to Avoid
 
-### How to Use
+❌ **Don't use Focus Mode too frequently** - Students get fatigued if their screens are constantly dimmed
 
-1. Select **Focus Mode** from the main menu
-2. Choose between **Disable Globally** (affects all players including offline) or **Select Team** (targets specific teams or players)
-3. Configure the focus message
-4. Toggle Focus Mode on/off as needed
+❌ **Don't forget to unlock players** - If you lock students to an area, remember to remove the lock when done
 
-When Focus Mode is disabled, all affected players automatically return to their previous state before Focus Mode was activated.
+❌ **Don't rely only on chat** - Chat messages scroll away; use Boss Bar or Focus Mode for important info
 
-## 🔒 Lock Players
+❌ **Don't set up timers without testing** - Make sure you know how to pause/edit/delete timers before using in class
 
-Control where players can move by setting movement boundaries. Lock settings can be applied to offline players and will take effect when they reconnect. Lock settings remain active for offline players.
+---
 
-### Lock Modes
+## Troubleshooting
 
-#### Center Mode (Fixed Location)
+**Problem: I don't see the Educator Toolbox in my inventory**
 
-Set a specific world location as the center where players can only move within the defined radius. The area remains fixed in place.
+Solutions:
+- Check if you're in the Teachers team
+- Leave and rejoin the world to trigger the toolbox appearing
+- Open Creative inventory and search for "Educator Toolbox"
 
-#### Player Mode (Follow Mode)
+**Problem: A tool isn't working**
 
-The lock area follows a designated player (usually the teacher). Students stay within radius of the moving center, useful for guided activities.
+Solutions:
+- Check the specific tool's requirements (some need 2+ players online)
+- Verify Educator Tools pack is active in World Settings → Behavior Packs
+- Read the tool's guide for common issues
 
-### Settings
+**More help:** See [FAQ and Troubleshooting](FAQ-and-Troubleshooting)
 
-Configure the **Radius** (distance players can move from center), **Teleport to Center** (return players to center when they exceed boundaries), **Show Boundaries** (display area limits when players approach the edge), and **Show Lock Message** (display warning when players try to leave the area).
+---
 
-### How to Use
+## Beyond the Toolbox
 
-1. Select **Lock Players** from the main menu
-2. Choose **Add a New Lock** or **View Blocked Teams**
-3. Configure lock settings:
-   - Select the team or player to lock (including offline players)
-   - Set the radius
-   - Choose lock mode (Center or Player)
-   - Configure boundary and teleport options
+The Educator Toolbox isn't the only feature in Educator Tools:
 
-## ⏰ Timer
+### Letter Blocks
 
-Create visible countdown timers for structured classroom activities.
+Special building blocks for creating words, math problems, and signs.
 
-### Timer Features
+- **[Letter Blocks - Getting Started](Letter-Blocks-Getting-Started)** - Learn how to use Letter Blocks
+- **[Letter Blocks - Activities](Letter-Blocks-Activities)** - Classroom activity ideas
 
-The timer appears at the top of all player screens via **Boss Bar Display** and as a physical timer object visible in the game world. Set custom countdown times with multiple controls to start, pause, reset, edit, and delete timers.
+### Extensions
 
-### How to Use
+Optional add-ons that expand Educator Tools with additional features.
 
-1. Select **Timer** from the main menu
-2. Click **Create** to set up a new timer
-3. Choose or set duration
-4. Use timer controls:
-   - **Start** → Begin countdown
-   - **Edit** → Modify time remaining
-   - **Reset** → Restart with original duration
-   - **Delete** → Remove timer
-   - **Hide Timer Entity** → Make world object invisible while keeping Boss Bar active
+- **[Extensions](Extensions)** - Browse all available extensions
+- **[More Letter Blocks Extension](Extensions-More-Letter-Blocks)** - Hundreds of new characters and themed backgrounds
 
-## 👥 Teams Management
+### Support Resources
 
-Organize players into groups for better classroom management.
+- **[FAQ and Troubleshooting](FAQ-and-Troubleshooting)** - Common problems and solutions
+- **[Glossary](Glossary)** - Minecraft terminology explained
+- **[Getting Help](Getting-Help)** - How to get support
 
-### Default Teams
+---
 
-**All Players** includes every player in the world. **Teachers** contains manually designated teaching staff. **Students** includes all players not in the Teachers team.
+## What's Next?
 
-### Custom Teams
+Choose your path:
 
-Create new teams with a custom team name as identifier, description for team purpose or details, and icon as visual identifier (Iron Axe, Clownfish, Diamond, Egg, or Potato).
+**If you're brand new:**
+→ [Quick Start Guide](Quick-Start-Guide) - Get started in 5 minutes
 
-### Team Operations
+**If you want to learn the basics:**
+→ [Essential Tools](Essential-Tools) - Master the 5 most important tools
 
-Create new custom teams, delete existing teams, edit team properties, and manage team members by adding or removing players.
+**If you're ready to explore everything:**
+→ [Student Management Tools](Student-Management-Tools)
+→ [Classroom Control Tools](Classroom-Control-Tools)
+→ [World Management Tools](World-Management-Tools)
 
-### How to Use
+**If you need help:**
+→ [FAQ and Troubleshooting](FAQ-and-Troubleshooting)
+→ [Getting Help](Getting-Help)
 
-1. Select **Teams Management** from the main menu
-2. Choose the desired operation
-3. Follow prompts to create, edit, or manage teams
+---
 
-## �️ Custom Nicknames
-
-Allow students to customize their player names with teacher oversight and approval. This feature enables personalized classroom experiences while maintaining teacher control over appropriate naming.
-
-### Features Overview
-
-**Teacher Management** provides full control over all student nicknames, nickname approval system, and customization settings. **Student Interface** allows students to set their own nickname with optional color customization. **Approval System** lets teachers review and approve or deny nickname requests before they take effect. **Custom Join/Leave Messages** display personalized notifications that include student nicknames. **Settings Control** gives teachers the ability to customize the entire nickname system behavior.
-
-### Nickname Settings
-
-Teachers can configure the nickname system with the following options:
-
-#### System Control
-
-- **Nicknames Enabled** → Toggle the entire nickname system on or off
-- **Prompt on Join** → When **OFF**, only teachers can modify nicknames. When **ON**, students are prompted to set a nickname upon joining the world. If a student cancels without setting a nickname, they must rejoin to try again or wait for the teacher to assign them one.
-- **Require Approval** → Enable teacher approval for all student nickname changes
-- **Allow Custom Colors** → Permit students to choose custom colors for their nicknames
-- **Custom Leave/Join Messages** → Enable personalized join and leave messages that include nicknames
-
-### Teacher Interface
-
-Teachers can manage nicknames through the **Player Nicknames** menu option.
-
-#### Managing Nicknames
-
-1. Select **Player Nicknames** from the main menu
-2. Choose between:
-   - **Edit Player Nicknames** → Directly set or modify nicknames for specific students
-   - **Nickname Settings** → Configure system behavior
-   - **Approval Queue** → Review and approve/deny pending nickname requests
-
-#### Editing Player Nicknames
-
-1. Select a student to edit
-2. Enter the desired nickname (leave empty to remove the nickname)
-3. Choose a color for the nickname
-4. Confirm the change
-
-Teachers can set nicknames directly without requiring student approval, and their changes apply immediately.
-
-#### Approving Nickname Requests
-
-When **Require Approval** is enabled:
-
-1. Select **Approval Queue** from the Player Nicknames menu
-2. View all pending nickname change requests
-3. Review each student's requested nickname
-4. Toggle the checkbox next to each request to approve or deny
-5. Submit your decisions
-
-Students receive notifications when their requests are approved or denied.
-
-#### Setting Your Nickname
-
-1. Select **Custom Nicknames** from the main menu (if available to students)
-2. Enter your desired nickname in the text field
-3. Select a color for your nickname (if **Allow Custom Colors** is enabled)
-4. Submit your nickname
-
-**Nickname Access:**
-
-- **If Prompt on Join is OFF** → The Custom Nicknames option will not appear to the student. Only teachers can assign nicknames to students.
-- **If Prompt on Join is ON** → You will be prompted to set a nickname when you join the world. If you cancel this prompt without setting a nickname, you will need to rejoin the world to be prompted again, or ask your teacher to set one for you.
-
-#### Nickname Submission
-
-- **Without Approval Required** → Nicknames take effect immediately
-- **With Approval Required** → Your nickname change is submitted for teacher review, and you receive confirmation once approved or denied
-- **Disabled Nicknames** → If nicknames are disabled, you cannot set or change your nickname
-
-### Nickname Features
-
-#### Display and Messages
-
-Nicknames are displayed in the game for all players to see, replacing the default Minecraft username in most contexts. **Join/Leave Messages** show personalized messages when students enter or leave:
-
-- Join: `[Nickname] joined the game (was [Original Name])`
-- Leave: `[Nickname] left the game (was [Original Name])`
-
-#### Color Support
-
-Nicknames support Minecraft color codes, allowing for colorful personalization. Students can choose from preset colors, or if allowed, select custom colors for their nicknames.
-
-#### Nickname Reset
-
-Teachers can clear a student's nickname by leaving the nickname field empty when editing. Students can also remove their nickname through the student interface.
-
-
-## �🎒 Inventory Management
-
-Control and manipulate player inventories across teams or individuals. This tool requires at least 2 players to be online in the world for copy operations.
-
-### Available Operations
-
-**Copy Inventory** transfers complete inventory from one player/team to another. **Copy Hotbar** transfers only hotbar items (first 9 slots). **Copy Item** transfers a specific item from inventory. **Clear Inventory** removes all items from player inventories.
-
-### How to Use
-
-1. Select **Inventory Management** from the main menu
-2. Choose the operation type
-3. Select source and target (for copy operations)
-4. For **Copy Item**, specify which item to transfer
-5. Confirm the action
-
-Copy operations require both source and target players to be online.
-
-## 🌍 World Management
-
-Control world settings and environmental conditions.
-
-### World Settings
-
-Toggle game rules without commands:
-
-- **Mob Spawning** → Enable or disable creature spawning
-- **Keep Inventory** → Control item retention on death
-- **Daylight Cycle** → Manage day/night progression
-- **Weather Cycle** → Control weather changes
-- **Immediate Respawn** → Skip death screen
-- **Command Blocks** → Enable command block functionality
-- **World Damage** → Control environmental damage
-- **Difficulty** → Set world difficulty (Peaceful, Easy, Normal, Hard)
-
-### Environment Settings
-
-#### Daytime Settings
-
-- **Select Daytime** → Choose specific times (Day, Night, Noon, Midnight, Sunrise, Sunset, Real Time)
-- **Daytime Cycle** → Toggle day/night progression
-
-The **Real Time** option synchronizes the in-game time with your local real-world time, making the Minecraft day/night cycle match the actual time of day.
-
-#### Weather Settings
-
-- **Select Weather** → Set weather type (Clear, Rain, Thunder)
-- **Weather Cycle** → Toggle weather changes
-
-#### Quick Actions
-
-- **Always Day** → Set time to noon and disable day/weather cycles
-
-### Classroom Limitations
-
-Disable specific Minecraft mechanics and entities to create a controlled classroom environment.
-
-#### Features
-
-Classroom Limitations provides granular control over items and entities that might disrupt learning activities. Teachers can selectively disable problematic game mechanics while maintaining the educational experience.
-
-#### Item Restrictions
-
-Control which items students can use:
-
-- **Ender Pearls** → Prevent students from using or holding ender pearls
-- **Eggs** → Prevent students from throwing eggs
-- **Arrows** → Remove arrows from inventories and block their usage
-- **Elytra** → Prevent students from gliding using Elytra
-- **Fireworks** → Prevent students from using firework rockets
-- **TNT** → Remove TNT from inventories and prevent placement
-- **Dragon Egg** → Prevent students from obtaining or using the dragon egg
-- **Potions** → Prevent students from using potions, splash potions, lingering potions, and ominous bottles
-
-#### Entity Restrictions
-
-Prevent specific entities from spawning:
-
-- **Wither** → Prevent the Wither boss from spawning
-- **Snow Golem** → Prevent snow golems from spawning
-- **Iron Golem** → Prevent iron golems from spawning
-- **Ender Dragon** → Prevent the Ender Dragon from spawning
-- **Elder Guardian** → Prevent elder guardians from spawning
-- **Warden** → Prevent the Warden from spawning
-
-#### How It Works
-
-When an item restriction is enabled, the system automatically removes restricted items from student inventories and prevents their use. When entity restrictions are enabled, the system blocks the spawning of restricted entities. Students receive chat notifications when they attempt to use restricted items or spawn blocked entities. Teachers are never affected by item restrictions and can use all items freely.
-
-#### How to Use
-
-1. Select **World Management** from the main menu
-2. Navigate to **Classroom Limitations**
-3. Navigate between **Disable Item usage** and **Disable Entities** sections
-4. Toggle individual restrictions on or off
-5. Changes apply immediately to all students
-6. Restricted items are automatically removed from inventories
-7. Blocked entities cannot spawn in the world
-
-### How to Use
-
-1. Select **World Management** from the main menu
-2. Choose between **World Settings** or **Environment**
-3. Configure desired settings using toggles and selectors
-4. Changes apply immediately to the world
+**Back to:** [Home](Home) | [Installation](Installation) | [Introduction](Introduction)

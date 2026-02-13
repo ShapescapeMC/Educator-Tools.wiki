@@ -1,35 +1,120 @@
-# Welcome to Shapescape's Educator Tools wiki!
+# Welcome to Educator Tools! 👋
 
-## What is Educator Tools?
+**A comprehensive classroom management toolkit for Minecraft Education Edition.**
 
-Educator Tools for Minecraft Education is an open-source add-on designed to enhance classroom management, lesson facilitation, and interactivity within Minecraft Education.
-
----
-
-### 🏠 Getting Started
-
-- 📜 [Introduction](/ShapescapeMC/Educator-Tools/wiki/Introduction)
-- 🚀 [Installation](/ShapescapeMC/Educator-Tools/wiki/Installation)
-
-### 🎮 User Guide
-
-- 🧰 [Educator Toolbox](/ShapescapeMC/Educator-Tools/wiki/Educator-Toolbox)
-- 🔤 [Letter Blocks](/ShapescapeMC/Educator-Tools/wiki/Letter-Blocks)
-  - ✏️ [Custom Letter Blocks](/ShapescapeMC/Educator-Tools/wiki/Custom-Letter-Blocks)
-  - ➕ [More Letter Blocks](/ShapescapeMC/Educator-Tools/wiki/More-Letter-Blocks)
-
-
-### 🛠️ For Developers
-
-- 💁 [Contributing](/ShapescapeMC/Educator-Tools/wiki/Contributing)
-- 🔧 [Development Setup](/ShapescapeMC/Educator-Tools/wiki/Development-Setup)
-- 🌐 [Translations](/ShapescapeMC/Educator-Tools/wiki/Translations)
-
-### 📚 Resources
-
-- 📥 [Downloads](https://github.com/ShapescapeMC/Educator-Tools/releases)
-- 🐛 [Issue Tracker](https://github.com/ShapescapeMC/Educator-Tools/issues)
+Educator Tools helps teachers control their virtual classroom with easy-to-use tools for teleporting students, managing teams, creating timed activities, and much more - all without needing to learn complex commands.
 
 ---
 
-<p align="center"><em>Made with ❤ by Shapescape – Enhancing Classroom Management</em></p>
+## 📘 For Teachers (Start Here!)
+
+### 🚀 Getting Started
+
+New to Educator Tools? Start with these guides:
+
+- **[What is Educator Tools?](Introduction)** - Learn what this pack can do for your classroom
+- **[Installation Guide](Installation)** - Get Educator Tools installed in 3 simple steps
+- **[Quick Start Guide](Quick-Start-Guide)** - Up and running in 5 minutes
+
+### 🎯 Learn the Tools
+
+**Begin here:**
+- **[Essential Tools](Essential-Tools)** - Master the 5 most important tools first
+
+**Then explore by category:**
+- **[Student Management Tools](Student-Management-Tools)** - Teleport, gamemode, teams, inventory
+- **[Classroom Control Tools](Classroom-Control-Tools)** - Focus mode, timers, assignments, nicknames
+- **[World Management Tools](World-Management-Tools)** - Time, weather, world settings, restrictions
+
+**Or see everything:**
+- **[Educator Toolbox - All Features](Educator-Toolbox)** - Complete reference guide
+
+### 🔤 Letter Blocks
+
+Build words, math problems, and signs with special letter blocks:
+
+- **[Letter Blocks - Getting Started](Letter-Blocks-Getting-Started)** - How to use letter blocks
+- **[Letter Blocks - Activities](Letter-Blocks-Activities)** - Classroom activity ideas
+
+### 🧩 Extensions
+
+Optional add-ons that expand Educator Tools with additional features:
+
+- **[Extensions](Extensions)** - Browse all available extensions
+- **[More Letter Blocks Extension](Extensions-More-Letter-Blocks)** - Hundreds of new characters and themed backgrounds
+
+### ❓ Help & Support
+
+Need assistance?
+
+- **[FAQ and Troubleshooting](FAQ-and-Troubleshooting)** - Common problems and solutions
+- **[Glossary](Glossary)** - Minecraft terms explained simply
+- **[Getting Help](Getting-Help)** - How to get support
+
+### 📋 Quick Reference
+
+- **[Printable Quick Reference](Printable-Quick-Reference)** - One-page cheat sheet for classroom use
+
+---
+
+## 🔧 For Developers
+
+Want to contribute or customize Educator Tools?
+
+- **[Developer Documentation](Developer-Documentation)** - Developer hub and overview
+- **[Contributing Guide](Contributing)** - How to contribute code or features
+- **[Development Setup](Development-Setup)** - Set up your development environment
+- **[Translations](Translations)** - Add or update language translations
+- **[Advanced Letter Blocks Configuration](Advanced-Letter-Blocks-Configuration)** - Create custom letter blocks
+
+---
+
+## 📚 Additional Resources
+
+### Downloads & Links
+
+- **[📥 Download Latest Version](https://github.com/ShapescapeMC/Educator-Tools/releases)** - Get the latest release
+- **[🐛 Report a Bug](https://github.com/ShapescapeMC/Educator-Tools/issues)** - Found a problem? Let us know
+- **[💬 Discussions](https://github.com/ShapescapeMC/Educator-Tools/discussions)** - Ask questions and share ideas
+
+### About
+
+Educator Tools is an open-source project designed to make classroom management in Minecraft Education Edition easier and more effective for teachers worldwide.
+
+**Key Features:**
+- ✅ No command knowledge required
+- ✅ Intuitive in-game interface
+- ✅ Comprehensive classroom management tools
+- ✅ Letter blocks for educational displays
+- ✅ Completely free and open-source
+- ✅ Regular updates and improvements
+
+---
+
+## Navigation Guide
+
+**If you're a teacher who wants to:**
+- **Get started quickly** → [Quick Start Guide](Quick-Start-Guide)
+- **Learn specific tools** → [Essential Tools](Essential-Tools) or [All Features](Educator-Toolbox)
+- **Use letter blocks** → [Letter Blocks Getting Started](Letter-Blocks-Getting-Started)
+- **Solve a problem** → [FAQ and Troubleshooting](FAQ-and-Troubleshooting)
+- **Get help** → [Getting Help](Getting-Help)
+
+**If you're a developer who wants to:**
+- **Contribute code** → [Contributing Guide](Contributing)
+- **Set up development** → [Development Setup](Development-Setup)
+- **Add translations** → [Translations](Translations)
+- **Customize letter blocks** → [Advanced Letter Blocks Configuration](Advanced-Letter-Blocks-Configuration)
+
+---
+
+<p align="center">
+  <strong>Made with ❤️ by Shapescape</strong><br>
+  <em>Enhancing Classroom Management in Minecraft Education</em>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ShapescapeMC/Educator-Tools">GitHub Repository</a> •
+  <a href="https://github.com/ShapescapeMC/Educator-Tools/releases">Download</a> •
+  <a href="https://github.com/ShapescapeMC/Educator-Tools/issues">Report Issues</a>
+</p>

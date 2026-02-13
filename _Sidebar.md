@@ -9,23 +9,55 @@
 - 🏡 [**Home**](/ShapescapeMC/Educator-Tools/wiki)
 - 📜 [**Introduction**](/ShapescapeMC/Educator-Tools/wiki/Introduction)
 - 🚀 [**Installation**](/ShapescapeMC/Educator-Tools/wiki/Installation)
+- ⚡ [**Quick Start**](/ShapescapeMC/Educator-Tools/wiki/Quick-Start-Guide)
 
 ---
 
-## 🎮 **User Guide**
+## 🎯 **For Teachers**
 
-- 🧰 [**Educator Toolbox**](/ShapescapeMC/Educator-Tools/wiki/Educator-Toolbox)
-- 🔤 [**Letter Blocks**](/ShapescapeMC/Educator-Tools/wiki/Letter-Blocks)
-  - ✏️ [**Custom Letter Blocks**](/ShapescapeMC/Educator-Tools/wiki/Custom-Letter-Blocks)
-  - ➕ [**More Letter Blocks**](/ShapescapeMC/Educator-Tools/wiki/More-Letter-Blocks)
+**Essential:**
+- 🌟 [**Essential Tools**](/ShapescapeMC/Educator-Tools/wiki/Essential-Tools)
+
+**All Tools:**
+- 👥 [**Student Management**](/ShapescapeMC/Educator-Tools/wiki/Student-Management-Tools)
+- 🎓 [**Classroom Control**](/ShapescapeMC/Educator-Tools/wiki/Classroom-Control-Tools)
+- 🌍 [**World Management**](/ShapescapeMC/Educator-Tools/wiki/World-Management-Tools)
+
+**Complete Guide:**
+- 🧰 [**All Features**](/ShapescapeMC/Educator-Tools/wiki/Educator-Toolbox)
 
 ---
 
-## 🛠️ **For Developers**
+## 🔤 **Letter Blocks**
 
+- 📖 [**Getting Started**](/ShapescapeMC/Educator-Tools/wiki/Letter-Blocks-Getting-Started)
+- 🎨 [**Activities & Ideas**](/ShapescapeMC/Educator-Tools/wiki/Letter-Blocks-Activities)
+
+---
+
+## 🧩 **Extensions**
+
+- 🧩 [**Extensions Hub**](/ShapescapeMC/Educator-Tools/wiki/Extensions)
+- ➕ [**More Letter Blocks**](/ShapescapeMC/Educator-Tools/wiki/Extensions-More-Letter-Blocks)
+
+---
+
+## ❓ **Help & Support**
+
+- 🆘 [**FAQ & Troubleshooting**](/ShapescapeMC/Educator-Tools/wiki/FAQ-and-Troubleshooting)
+- 📚 [**Glossary**](/ShapescapeMC/Educator-Tools/wiki/Glossary)
+- 💬 [**Getting Help**](/ShapescapeMC/Educator-Tools/wiki/Getting-Help)
+- 📋 [**Quick Reference**](/ShapescapeMC/Educator-Tools/wiki/Printable-Quick-Reference)
+
+---
+
+## 🔧 **For Developers**
+
+- 📘 [**Developer Docs**](/ShapescapeMC/Educator-Tools/wiki/Developer-Documentation)
 - 💁 [**Contributing**](/ShapescapeMC/Educator-Tools/wiki/Contributing)
-- 🔧 [**Development Setup**](/ShapescapeMC/Educator-Tools/wiki/Development-Setup)
+- 🛠️ [**Dev Setup**](/ShapescapeMC/Educator-Tools/wiki/Development-Setup)
 - 🌐 [**Translations**](/ShapescapeMC/Educator-Tools/wiki/Translations)
+- ⚙️ [**Advanced Config**](/ShapescapeMC/Educator-Tools/wiki/Advanced-Letter-Blocks-Configuration)
 
 ---
 
@@ -37,6 +69,6 @@
 ---
 
 <p align="center">
-  <small><em>Made with ❤ by Shapescape</em></small><br/>
+  <small><em>Made with ❤️ by Shapescape</em></small><br/>
   <small>🏫 Enhancing Classroom Management</small>
 </p>

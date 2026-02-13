@@ -7,7 +7,7 @@ Educator Tools supports multiple languages to make the add-on accessible to educ
 The translation system is located in the main repository under:
 
 ```
-regolith/filters_data/system_template/educator_tools/ui/translations/
+regolith/filters_data/modular_mc/educator_tools/translations/
 ```
 
 Each language is represented by a `.lang` file named with the appropriate locale code (e.g., `en_US.lang`, `it_IT.lang`, `fr_FR.lang`).
@@ -26,7 +26,7 @@ Before adding translations, make sure you have:
 1. **Navigate to the translations directory:**
 
    ```bash
-   cd regolith/filters_data/system_template/educator_tools/ui/translations
+   cd regolith/filters_data/modular_mc/educator_tools/translations
    ```
 
 2. **Copy the base English file:**
@@ -73,7 +73,7 @@ Before adding translations, make sure you have:
    #### Using Command Line
 
    ```bash
-   git add regolith/filters_data/system_template/educator_tools/ui/translations/your_locale.lang
+   git add regolith/filters_data/modular_mc/educator_tools/translations/your_locale.lang
    git commit -m "Add [Language Name] translation (your_locale)"
    ```
 
