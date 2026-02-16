@@ -97,9 +97,6 @@ The fastest way to get perfect lighting for classroom use.
    - 🌄 **Sunrise** - Dawn, sun rising
    - 🕐 **Real Time** - Syncs with your actual local time
 
-> [!TIP]
-> Use **Noon** for screenshots and videos to eliminate shadows. Use **Real Time** for science lessons about day/night cycles.
-
 #### Control Day/Night Cycle
 
 **Steps:**
